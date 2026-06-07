@@ -1,0 +1,581 @@
+============================================================
+🔍 FASE 2: GRID SEARCH OPTIMASI THRESHOLD CCA 🔍
+============================================================
+
+
+============================================================
+MEMULAI PENCARIAN UNTUK ARSITEKTUR 3 SLICES
+============================================================
+
+🚀 Menguji Model: U-Net (3 Slices) di cuda
+
+  [Pasien: BraTS-GLI-00005-100]
+    > Threshold   0 Voxel | Avg G-DSC: 25.05% | Avg L-DSC: 0.57%
+    > Threshold  25 Voxel | Avg G-DSC: 25.13% | Avg L-DSC: 1.01%
+    > Threshold  50 Voxel | Avg G-DSC: 25.19% | Avg L-DSC: 1.15%
+    > Threshold  75 Voxel | Avg G-DSC: 25.34% | Avg L-DSC: 1.41%
+    > Threshold 100 Voxel | Avg G-DSC: 25.42% | Avg L-DSC: 1.59%
+    > Threshold 125 Voxel | Avg G-DSC: 25.46% | Avg L-DSC: 1.70%
+    > Threshold 150 Voxel | Avg G-DSC: 25.46% | Avg L-DSC: 1.70%
+    > Threshold 175 Voxel | Avg G-DSC: 25.46% | Avg L-DSC: 1.70%
+    > Threshold 200 Voxel | Avg G-DSC: 25.46% | Avg L-DSC: 1.70%
+    > Threshold 225 Voxel | Avg G-DSC: 25.46% | Avg L-DSC: 1.70%
+    > Threshold 250 Voxel | Avg G-DSC: 25.57% | Avg L-DSC: 1.71%
+    > Threshold 275 Voxel | Avg G-DSC: 25.57% | Avg L-DSC: 1.71%
+    > Threshold 300 Voxel | Avg G-DSC: 25.57% | Avg L-DSC: 1.71%
+    > Threshold 325 Voxel | Avg G-DSC: 25.57% | Avg L-DSC: 1.71%
+    > Threshold 350 Voxel | Avg G-DSC: 25.57% | Avg L-DSC: 1.71%
+    > Threshold 375 Voxel | Avg G-DSC: 25.57% | Avg L-DSC: 1.71%
+    > Threshold 400 Voxel | Avg G-DSC: 25.57% | Avg L-DSC: 1.71%
+    > Threshold 425 Voxel | Avg G-DSC: 25.77% | Avg L-DSC: 1.84%
+    > Threshold 450 Voxel | Avg G-DSC: 25.77% | Avg L-DSC: 1.84%
+    > Threshold 475 Voxel | Avg G-DSC: 25.77% | Avg L-DSC: 1.84%
+    > Threshold 500 Voxel | Avg G-DSC: 25.77% | Avg L-DSC: 1.84%
+
+  [Pasien: BraTS-GLI-00005-101]
+    > Threshold   0 Voxel | Avg G-DSC: 25.64% | Avg L-DSC: 0.58%
+    > Threshold  25 Voxel | Avg G-DSC: 25.70% | Avg L-DSC: 1.07%
+    > Threshold  50 Voxel | Avg G-DSC: 25.75% | Avg L-DSC: 1.29%
+    > Threshold  75 Voxel | Avg G-DSC: 92.55% | Avg L-DSC: 68.66%
+    > Threshold 100 Voxel | Avg G-DSC: 92.60% | Avg L-DSC: 69.03%
+    > Threshold 125 Voxel | Avg G-DSC: 92.60% | Avg L-DSC: 69.03%
+    > Threshold 150 Voxel | Avg G-DSC: 92.60% | Avg L-DSC: 69.03%
+    > Threshold 175 Voxel | Avg G-DSC: 92.60% | Avg L-DSC: 69.03%
+    > Threshold 200 Voxel | Avg G-DSC: 92.60% | Avg L-DSC: 69.03%
+    > Threshold 225 Voxel | Avg G-DSC: 92.80% | Avg L-DSC: 69.28%
+    > Threshold 250 Voxel | Avg G-DSC: 92.91% | Avg L-DSC: 69.58%
+    > Threshold 275 Voxel | Avg G-DSC: 92.91% | Avg L-DSC: 69.58%
+    > Threshold 300 Voxel | Avg G-DSC: 92.91% | Avg L-DSC: 69.58%
+    > Threshold 325 Voxel | Avg G-DSC: 93.06% | Avg L-DSC: 71.07%
+    > Threshold 350 Voxel | Avg G-DSC: 93.06% | Avg L-DSC: 71.07%
+    > Threshold 375 Voxel | Avg G-DSC: 93.06% | Avg L-DSC: 71.07%
+    > Threshold 400 Voxel | Avg G-DSC: 93.06% | Avg L-DSC: 71.07%
+    > Threshold 425 Voxel | Avg G-DSC: 93.06% | Avg L-DSC: 71.07%
+    > Threshold 450 Voxel | Avg G-DSC: 93.06% | Avg L-DSC: 71.07%
+    > Threshold 475 Voxel | Avg G-DSC: 93.06% | Avg L-DSC: 71.07%
+    > Threshold 500 Voxel | Avg G-DSC: 93.06% | Avg L-DSC: 71.07%
+
+  [Pasien: BraTS-GLI-00006-100]
+    > Threshold   0 Voxel | Avg G-DSC: 23.88% | Avg L-DSC: 0.92%
+    > Threshold  25 Voxel | Avg G-DSC: 23.91% | Avg L-DSC: 1.84%
+    > Threshold  50 Voxel | Avg G-DSC: 90.63% | Avg L-DSC: 69.06%
+    > Threshold  75 Voxel | Avg G-DSC: 90.56% | Avg L-DSC: 69.06%
+    > Threshold 100 Voxel | Avg G-DSC: 90.56% | Avg L-DSC: 69.06%
+    > Threshold 125 Voxel | Avg G-DSC: 90.63% | Avg L-DSC: 69.33%
+    > Threshold 150 Voxel | Avg G-DSC: 90.63% | Avg L-DSC: 69.33%
+    > Threshold 175 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 200 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 225 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 250 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 275 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 300 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 325 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 350 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 375 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 400 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 425 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 450 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 475 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+    > Threshold 500 Voxel | Avg G-DSC: 90.74% | Avg L-DSC: 69.68%
+
+🚀 Menguji Model: ResU-Net (3 Slices) di cuda
+
+  [Pasien: BraTS-GLI-00005-100]
+    > Threshold   0 Voxel | Avg G-DSC: 25.53% | Avg L-DSC: 0.18%
+    > Threshold  25 Voxel | Avg G-DSC: 25.65% | Avg L-DSC: 0.41%
+    > Threshold  50 Voxel | Avg G-DSC: 25.74% | Avg L-DSC: 0.52%
+    > Threshold  75 Voxel | Avg G-DSC: 25.76% | Avg L-DSC: 0.54%
+    > Threshold 100 Voxel | Avg G-DSC: 25.87% | Avg L-DSC: 0.58%
+    > Threshold 125 Voxel | Avg G-DSC: 25.93% | Avg L-DSC: 0.58%
+    > Threshold 150 Voxel | Avg G-DSC: 26.01% | Avg L-DSC: 0.72%
+    > Threshold 175 Voxel | Avg G-DSC: 26.10% | Avg L-DSC: 0.77%
+    > Threshold 200 Voxel | Avg G-DSC: 26.10% | Avg L-DSC: 0.77%
+    > Threshold 225 Voxel | Avg G-DSC: 26.10% | Avg L-DSC: 0.77%
+    > Threshold 250 Voxel | Avg G-DSC: 26.10% | Avg L-DSC: 0.77%
+    > Threshold 275 Voxel | Avg G-DSC: 26.10% | Avg L-DSC: 0.77%
+    > Threshold 300 Voxel | Avg G-DSC: 26.25% | Avg L-DSC: 0.85%
+    > Threshold 325 Voxel | Avg G-DSC: 26.25% | Avg L-DSC: 0.85%
+    > Threshold 350 Voxel | Avg G-DSC: 26.25% | Avg L-DSC: 0.85%
+    > Threshold 375 Voxel | Avg G-DSC: 26.25% | Avg L-DSC: 0.85%
+    > Threshold 400 Voxel | Avg G-DSC: 26.47% | Avg L-DSC: 0.95%
+    > Threshold 425 Voxel | Avg G-DSC: 26.71% | Avg L-DSC: 1.16%
+    > Threshold 450 Voxel | Avg G-DSC: 26.71% | Avg L-DSC: 1.16%
+    > Threshold 475 Voxel | Avg G-DSC: 26.71% | Avg L-DSC: 1.16%
+    > Threshold 500 Voxel | Avg G-DSC: 26.98% | Avg L-DSC: 1.29%
+
+  [Pasien: BraTS-GLI-00005-101]
+    > Threshold   0 Voxel | Avg G-DSC: 27.76% | Avg L-DSC: 0.41%
+    > Threshold  25 Voxel | Avg G-DSC: 27.84% | Avg L-DSC: 1.11%
+    > Threshold  50 Voxel | Avg G-DSC: 27.90% | Avg L-DSC: 1.27%
+    > Threshold  75 Voxel | Avg G-DSC: 27.93% | Avg L-DSC: 1.47%
+    > Threshold 100 Voxel | Avg G-DSC: 27.93% | Avg L-DSC: 1.47%
+    > Threshold 125 Voxel | Avg G-DSC: 27.93% | Avg L-DSC: 1.47%
+    > Threshold 150 Voxel | Avg G-DSC: 27.93% | Avg L-DSC: 1.47%
+    > Threshold 175 Voxel | Avg G-DSC: 27.93% | Avg L-DSC: 1.47%
+    > Threshold 200 Voxel | Avg G-DSC: 28.04% | Avg L-DSC: 1.75%
+    > Threshold 225 Voxel | Avg G-DSC: 28.04% | Avg L-DSC: 1.75%
+    > Threshold 250 Voxel | Avg G-DSC: 28.19% | Avg L-DSC: 3.13%
+    > Threshold 275 Voxel | Avg G-DSC: 28.19% | Avg L-DSC: 3.13%
+    > Threshold 300 Voxel | Avg G-DSC: 28.38% | Avg L-DSC: 4.06%
+    > Threshold 325 Voxel | Avg G-DSC: 28.38% | Avg L-DSC: 4.06%
+    > Threshold 350 Voxel | Avg G-DSC: 28.38% | Avg L-DSC: 4.06%
+    > Threshold 375 Voxel | Avg G-DSC: 28.38% | Avg L-DSC: 4.06%
+    > Threshold 400 Voxel | Avg G-DSC: 28.38% | Avg L-DSC: 4.06%
+    > Threshold 425 Voxel | Avg G-DSC: 28.38% | Avg L-DSC: 4.06%
+    > Threshold 450 Voxel | Avg G-DSC: 28.38% | Avg L-DSC: 4.06%
+    > Threshold 475 Voxel | Avg G-DSC: 28.38% | Avg L-DSC: 4.06%
+    > Threshold 500 Voxel | Avg G-DSC: 95.35% | Avg L-DSC: 73.84%
+
+  [Pasien: BraTS-GLI-00006-100]
+    > Threshold   0 Voxel | Avg G-DSC: 14.23% | Avg L-DSC: 0.19%
+    > Threshold  25 Voxel | Avg G-DSC: 14.29% | Avg L-DSC: 0.37%
+    > Threshold  50 Voxel | Avg G-DSC: 14.36% | Avg L-DSC: 0.51%
+    > Threshold  75 Voxel | Avg G-DSC: 14.42% | Avg L-DSC: 0.66%
+    > Threshold 100 Voxel | Avg G-DSC: 14.39% | Avg L-DSC: 0.96%
+    > Threshold 125 Voxel | Avg G-DSC: 14.39% | Avg L-DSC: 0.96%
+    > Threshold 150 Voxel | Avg G-DSC: 14.47% | Avg L-DSC: 1.32%
+    > Threshold 175 Voxel | Avg G-DSC: 81.23% | Avg L-DSC: 68.12%
+    > Threshold 200 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 225 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 250 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 275 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 300 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 325 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 350 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 375 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 400 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 425 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 450 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 475 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+    > Threshold 500 Voxel | Avg G-DSC: 80.84% | Avg L-DSC: 68.09%
+
+🚀 Menguji Model: Attention U-Net (3 Slices) di cuda
+
+  [Pasien: BraTS-GLI-00005-100]
+    > Threshold   0 Voxel | Avg G-DSC: 24.32% | Avg L-DSC: 0.31%
+    > Threshold  25 Voxel | Avg G-DSC: 24.46% | Avg L-DSC: 0.53%
+    > Threshold  50 Voxel | Avg G-DSC: 24.64% | Avg L-DSC: 0.73%
+    > Threshold  75 Voxel | Avg G-DSC: 24.70% | Avg L-DSC: 0.77%
+    > Threshold 100 Voxel | Avg G-DSC: 24.77% | Avg L-DSC: 0.83%
+    > Threshold 125 Voxel | Avg G-DSC: 25.02% | Avg L-DSC: 1.00%
+    > Threshold 150 Voxel | Avg G-DSC: 25.14% | Avg L-DSC: 1.09%
+    > Threshold 175 Voxel | Avg G-DSC: 25.21% | Avg L-DSC: 1.15%
+    > Threshold 200 Voxel | Avg G-DSC: 25.37% | Avg L-DSC: 1.27%
+    > Threshold 225 Voxel | Avg G-DSC: 92.14% | Avg L-DSC: 67.94%
+    > Threshold 250 Voxel | Avg G-DSC: 92.14% | Avg L-DSC: 67.94%
+    > Threshold 275 Voxel | Avg G-DSC: 92.26% | Avg L-DSC: 68.01%
+    > Threshold 300 Voxel | Avg G-DSC: 92.52% | Avg L-DSC: 68.19%
+    > Threshold 325 Voxel | Avg G-DSC: 92.67% | Avg L-DSC: 68.40%
+    > Threshold 350 Voxel | Avg G-DSC: 92.67% | Avg L-DSC: 68.40%
+    > Threshold 375 Voxel | Avg G-DSC: 92.67% | Avg L-DSC: 68.40%
+    > Threshold 400 Voxel | Avg G-DSC: 92.67% | Avg L-DSC: 68.40%
+    > Threshold 425 Voxel | Avg G-DSC: 92.67% | Avg L-DSC: 68.40%
+    > Threshold 450 Voxel | Avg G-DSC: 93.10% | Avg L-DSC: 68.70%
+    > Threshold 475 Voxel | Avg G-DSC: 93.10% | Avg L-DSC: 68.70%
+    > Threshold 500 Voxel | Avg G-DSC: 93.10% | Avg L-DSC: 68.70%
+
+  [Pasien: BraTS-GLI-00005-101]
+    > Threshold   0 Voxel | Avg G-DSC: 23.34% | Avg L-DSC: 0.29%
+    > Threshold  25 Voxel | Avg G-DSC: 23.49% | Avg L-DSC: 0.67%
+    > Threshold  50 Voxel | Avg G-DSC: 23.54% | Avg L-DSC: 0.74%
+    > Threshold  75 Voxel | Avg G-DSC: 23.63% | Avg L-DSC: 0.84%
+    > Threshold 100 Voxel | Avg G-DSC: 23.63% | Avg L-DSC: 0.91%
+    > Threshold 125 Voxel | Avg G-DSC: 90.39% | Avg L-DSC: 67.66%
+    > Threshold 150 Voxel | Avg G-DSC: 90.57% | Avg L-DSC: 67.81%
+    > Threshold 175 Voxel | Avg G-DSC: 90.79% | Avg L-DSC: 68.01%
+    > Threshold 200 Voxel | Avg G-DSC: 90.87% | Avg L-DSC: 68.09%
+    > Threshold 225 Voxel | Avg G-DSC: 90.97% | Avg L-DSC: 68.19%
+    > Threshold 250 Voxel | Avg G-DSC: 91.07% | Avg L-DSC: 68.29%
+    > Threshold 275 Voxel | Avg G-DSC: 91.19% | Avg L-DSC: 68.42%
+    > Threshold 300 Voxel | Avg G-DSC: 91.32% | Avg L-DSC: 68.56%
+    > Threshold 325 Voxel | Avg G-DSC: 91.32% | Avg L-DSC: 68.56%
+    > Threshold 350 Voxel | Avg G-DSC: 91.32% | Avg L-DSC: 68.56%
+    > Threshold 375 Voxel | Avg G-DSC: 91.32% | Avg L-DSC: 68.56%
+    > Threshold 400 Voxel | Avg G-DSC: 91.32% | Avg L-DSC: 68.56%
+    > Threshold 425 Voxel | Avg G-DSC: 91.32% | Avg L-DSC: 68.56%
+    > Threshold 450 Voxel | Avg G-DSC: 91.32% | Avg L-DSC: 68.56%
+    > Threshold 475 Voxel | Avg G-DSC: 91.32% | Avg L-DSC: 68.56%
+    > Threshold 500 Voxel | Avg G-DSC: 91.32% | Avg L-DSC: 68.56%
+
+  [Pasien: BraTS-GLI-00006-100]
+    > Threshold   0 Voxel | Avg G-DSC: 21.93% | Avg L-DSC: 0.58%
+    > Threshold  25 Voxel | Avg G-DSC: 21.94% | Avg L-DSC: 0.76%
+    > Threshold  50 Voxel | Avg G-DSC: 22.09% | Avg L-DSC: 1.11%
+    > Threshold  75 Voxel | Avg G-DSC: 22.15% | Avg L-DSC: 1.23%
+    > Threshold 100 Voxel | Avg G-DSC: 22.19% | Avg L-DSC: 1.31%
+    > Threshold 125 Voxel | Avg G-DSC: 22.35% | Avg L-DSC: 1.49%
+    > Threshold 150 Voxel | Avg G-DSC: 22.35% | Avg L-DSC: 1.49%
+    > Threshold 175 Voxel | Avg G-DSC: 22.35% | Avg L-DSC: 1.49%
+    > Threshold 200 Voxel | Avg G-DSC: 22.45% | Avg L-DSC: 1.50%
+    > Threshold 225 Voxel | Avg G-DSC: 89.32% | Avg L-DSC: 68.29%
+    > Threshold 250 Voxel | Avg G-DSC: 89.32% | Avg L-DSC: 68.29%
+    > Threshold 275 Voxel | Avg G-DSC: 89.32% | Avg L-DSC: 68.29%
+    > Threshold 300 Voxel | Avg G-DSC: 89.32% | Avg L-DSC: 68.29%
+    > Threshold 325 Voxel | Avg G-DSC: 89.49% | Avg L-DSC: 68.42%
+    > Threshold 350 Voxel | Avg G-DSC: 89.66% | Avg L-DSC: 68.58%
+    > Threshold 375 Voxel | Avg G-DSC: 89.66% | Avg L-DSC: 68.58%
+    > Threshold 400 Voxel | Avg G-DSC: 89.86% | Avg L-DSC: 68.78%
+    > Threshold 425 Voxel | Avg G-DSC: 89.86% | Avg L-DSC: 68.78%
+    > Threshold 450 Voxel | Avg G-DSC: 89.86% | Avg L-DSC: 68.78%
+    > Threshold 475 Voxel | Avg G-DSC: 89.86% | Avg L-DSC: 68.78%
+    > Threshold 500 Voxel | Avg G-DSC: 89.86% | Avg L-DSC: 68.78%
+
+🚀 Menguji Model: Attention ResU-Net (3 Slices) di cuda
+
+  [Pasien: BraTS-GLI-00005-100]
+    > Threshold   0 Voxel | Avg G-DSC: 25.90% | Avg L-DSC: 0.72%
+    > Threshold  25 Voxel | Avg G-DSC: 25.97% | Avg L-DSC: 1.37%
+    > Threshold  50 Voxel | Avg G-DSC: 25.99% | Avg L-DSC: 1.53%
+    > Threshold  75 Voxel | Avg G-DSC: 26.04% | Avg L-DSC: 1.63%
+    > Threshold 100 Voxel | Avg G-DSC: 26.09% | Avg L-DSC: 1.74%
+    > Threshold 125 Voxel | Avg G-DSC: 26.24% | Avg L-DSC: 2.02%
+    > Threshold 150 Voxel | Avg G-DSC: 26.24% | Avg L-DSC: 2.02%
+    > Threshold 175 Voxel | Avg G-DSC: 26.24% | Avg L-DSC: 2.02%
+    > Threshold 200 Voxel | Avg G-DSC: 26.24% | Avg L-DSC: 2.02%
+    > Threshold 225 Voxel | Avg G-DSC: 26.37% | Avg L-DSC: 2.40%
+    > Threshold 250 Voxel | Avg G-DSC: 26.37% | Avg L-DSC: 2.40%
+    > Threshold 275 Voxel | Avg G-DSC: 26.37% | Avg L-DSC: 2.40%
+    > Threshold 300 Voxel | Avg G-DSC: 93.23% | Avg L-DSC: 69.32%
+    > Threshold 325 Voxel | Avg G-DSC: 93.23% | Avg L-DSC: 69.32%
+    > Threshold 350 Voxel | Avg G-DSC: 93.23% | Avg L-DSC: 69.32%
+    > Threshold 375 Voxel | Avg G-DSC: 93.23% | Avg L-DSC: 69.32%
+    > Threshold 400 Voxel | Avg G-DSC: 93.23% | Avg L-DSC: 69.32%
+    > Threshold 425 Voxel | Avg G-DSC: 93.23% | Avg L-DSC: 69.32%
+    > Threshold 450 Voxel | Avg G-DSC: 93.23% | Avg L-DSC: 69.32%
+    > Threshold 475 Voxel | Avg G-DSC: 93.23% | Avg L-DSC: 69.32%
+    > Threshold 500 Voxel | Avg G-DSC: 93.23% | Avg L-DSC: 69.32%
+
+  [Pasien: BraTS-GLI-00005-101]
+    > Threshold   0 Voxel | Avg G-DSC: 28.30% | Avg L-DSC: 0.53%
+    > Threshold  25 Voxel | Avg G-DSC: 28.41% | Avg L-DSC: 1.24%
+    > Threshold  50 Voxel | Avg G-DSC: 28.60% | Avg L-DSC: 2.20%
+    > Threshold  75 Voxel | Avg G-DSC: 28.85% | Avg L-DSC: 5.77%
+    > Threshold 100 Voxel | Avg G-DSC: 28.85% | Avg L-DSC: 5.77%
+    > Threshold 125 Voxel | Avg G-DSC: 28.85% | Avg L-DSC: 5.77%
+    > Threshold 150 Voxel | Avg G-DSC: 28.93% | Avg L-DSC: 5.79%
+    > Threshold 175 Voxel | Avg G-DSC: 28.93% | Avg L-DSC: 5.79%
+    > Threshold 200 Voxel | Avg G-DSC: 28.93% | Avg L-DSC: 5.79%
+    > Threshold 225 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 250 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 275 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 300 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 325 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 350 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 375 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 400 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 425 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 450 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 475 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+    > Threshold 500 Voxel | Avg G-DSC: 95.73% | Avg L-DSC: 73.94%
+
+  [Pasien: BraTS-GLI-00006-100]
+    > Threshold   0 Voxel | Avg G-DSC: 18.95% | Avg L-DSC: 1.72%
+    > Threshold  25 Voxel | Avg G-DSC: 18.97% | Avg L-DSC: 2.37%
+    > Threshold  50 Voxel | Avg G-DSC: 18.97% | Avg L-DSC: 2.37%
+    > Threshold  75 Voxel | Avg G-DSC: 18.97% | Avg L-DSC: 2.37%
+    > Threshold 100 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 125 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 150 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 175 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 200 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 225 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 250 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 275 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 300 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 325 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 350 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 375 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 400 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 425 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 450 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 475 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+    > Threshold 500 Voxel | Avg G-DSC: 85.70% | Avg L-DSC: 69.05%
+
+
+============================================================
+MEMULAI PENCARIAN UNTUK ARSITEKTUR 5 SLICES
+============================================================
+
+🚀 Menguji Model: U-Net (5 Slices) di cuda
+
+  [Pasien: BraTS-GLI-00005-100]
+    > Threshold   0 Voxel | Avg G-DSC: 24.61% | Avg L-DSC: 0.37%
+    > Threshold  25 Voxel | Avg G-DSC: 24.70% | Avg L-DSC: 0.69%
+    > Threshold  50 Voxel | Avg G-DSC: 24.77% | Avg L-DSC: 0.80%
+    > Threshold  75 Voxel | Avg G-DSC: 91.63% | Avg L-DSC: 67.75%
+    > Threshold 100 Voxel | Avg G-DSC: 91.71% | Avg L-DSC: 68.06%
+    > Threshold 125 Voxel | Avg G-DSC: 91.77% | Avg L-DSC: 68.14%
+    > Threshold 150 Voxel | Avg G-DSC: 91.77% | Avg L-DSC: 68.14%
+    > Threshold 175 Voxel | Avg G-DSC: 91.77% | Avg L-DSC: 68.14%
+    > Threshold 200 Voxel | Avg G-DSC: 91.85% | Avg L-DSC: 68.24%
+    > Threshold 225 Voxel | Avg G-DSC: 91.95% | Avg L-DSC: 68.47%
+    > Threshold 250 Voxel | Avg G-DSC: 92.06% | Avg L-DSC: 68.62%
+    > Threshold 275 Voxel | Avg G-DSC: 92.06% | Avg L-DSC: 68.62%
+    > Threshold 300 Voxel | Avg G-DSC: 92.06% | Avg L-DSC: 68.62%
+    > Threshold 325 Voxel | Avg G-DSC: 92.06% | Avg L-DSC: 68.62%
+    > Threshold 350 Voxel | Avg G-DSC: 92.06% | Avg L-DSC: 68.62%
+    > Threshold 375 Voxel | Avg G-DSC: 92.06% | Avg L-DSC: 68.62%
+    > Threshold 400 Voxel | Avg G-DSC: 92.06% | Avg L-DSC: 68.62%
+    > Threshold 425 Voxel | Avg G-DSC: 92.25% | Avg L-DSC: 68.80%
+    > Threshold 450 Voxel | Avg G-DSC: 92.25% | Avg L-DSC: 68.80%
+    > Threshold 475 Voxel | Avg G-DSC: 92.25% | Avg L-DSC: 68.80%
+    > Threshold 500 Voxel | Avg G-DSC: 92.25% | Avg L-DSC: 68.80%
+
+  [Pasien: BraTS-GLI-00005-101]
+    > Threshold   0 Voxel | Avg G-DSC: 24.08% | Avg L-DSC: 0.43%
+    > Threshold  25 Voxel | Avg G-DSC: 24.18% | Avg L-DSC: 0.78%
+    > Threshold  50 Voxel | Avg G-DSC: 24.22% | Avg L-DSC: 0.87%
+    > Threshold  75 Voxel | Avg G-DSC: 24.37% | Avg L-DSC: 1.36%
+    > Threshold 100 Voxel | Avg G-DSC: 91.11% | Avg L-DSC: 68.30%
+    > Threshold 125 Voxel | Avg G-DSC: 91.21% | Avg L-DSC: 68.56%
+    > Threshold 150 Voxel | Avg G-DSC: 91.24% | Avg L-DSC: 68.56%
+    > Threshold 175 Voxel | Avg G-DSC: 91.24% | Avg L-DSC: 68.56%
+    > Threshold 200 Voxel | Avg G-DSC: 91.24% | Avg L-DSC: 68.56%
+    > Threshold 225 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 250 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 275 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 300 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 325 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 350 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 375 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 400 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 425 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 450 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 475 Voxel | Avg G-DSC: 91.52% | Avg L-DSC: 69.15%
+    > Threshold 500 Voxel | Avg G-DSC: 91.74% | Avg L-DSC: 69.45%
+
+  [Pasien: BraTS-GLI-00006-100]
+    > Threshold   0 Voxel | Avg G-DSC: 23.15% | Avg L-DSC: 0.54%
+    > Threshold  25 Voxel | Avg G-DSC: 23.18% | Avg L-DSC: 0.68%
+    > Threshold  50 Voxel | Avg G-DSC: 23.24% | Avg L-DSC: 0.80%
+    > Threshold  75 Voxel | Avg G-DSC: 23.33% | Avg L-DSC: 0.90%
+    > Threshold 100 Voxel | Avg G-DSC: 23.46% | Avg L-DSC: 1.07%
+    > Threshold 125 Voxel | Avg G-DSC: 90.35% | Avg L-DSC: 67.98%
+    > Threshold 150 Voxel | Avg G-DSC: 90.35% | Avg L-DSC: 67.98%
+    > Threshold 175 Voxel | Avg G-DSC: 90.35% | Avg L-DSC: 67.98%
+    > Threshold 200 Voxel | Avg G-DSC: 90.35% | Avg L-DSC: 67.98%
+    > Threshold 225 Voxel | Avg G-DSC: 90.46% | Avg L-DSC: 68.07%
+    > Threshold 250 Voxel | Avg G-DSC: 90.70% | Avg L-DSC: 68.27%
+    > Threshold 275 Voxel | Avg G-DSC: 90.70% | Avg L-DSC: 68.27%
+    > Threshold 300 Voxel | Avg G-DSC: 90.85% | Avg L-DSC: 68.40%
+    > Threshold 325 Voxel | Avg G-DSC: 90.85% | Avg L-DSC: 68.40%
+    > Threshold 350 Voxel | Avg G-DSC: 91.03% | Avg L-DSC: 68.54%
+    > Threshold 375 Voxel | Avg G-DSC: 91.03% | Avg L-DSC: 68.54%
+    > Threshold 400 Voxel | Avg G-DSC: 91.03% | Avg L-DSC: 68.54%
+    > Threshold 425 Voxel | Avg G-DSC: 91.03% | Avg L-DSC: 68.54%
+    > Threshold 450 Voxel | Avg G-DSC: 91.03% | Avg L-DSC: 68.54%
+    > Threshold 475 Voxel | Avg G-DSC: 91.03% | Avg L-DSC: 68.54%
+    > Threshold 500 Voxel | Avg G-DSC: 91.03% | Avg L-DSC: 68.54%
+
+🚀 Menguji Model: ResU-Net (5 Slices) di cuda
+
+  [Pasien: BraTS-GLI-00005-100]
+    > Threshold   0 Voxel | Avg G-DSC: 19.26% | Avg L-DSC: 0.88%
+    > Threshold  25 Voxel | Avg G-DSC: 85.91% | Avg L-DSC: 68.42%
+    > Threshold  50 Voxel | Avg G-DSC: 85.86% | Avg L-DSC: 68.41%
+    > Threshold  75 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 100 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 125 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 150 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 175 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 200 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 225 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 250 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 275 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 300 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 325 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 350 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 375 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 400 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 425 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 450 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 475 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+    > Threshold 500 Voxel | Avg G-DSC: 85.90% | Avg L-DSC: 68.59%
+
+  [Pasien: BraTS-GLI-00005-101]
+    > Threshold   0 Voxel | Avg G-DSC: 90.16% | Avg L-DSC: 69.28%
+    > Threshold  25 Voxel | Avg G-DSC: 90.15% | Avg L-DSC: 70.02%
+    > Threshold  50 Voxel | Avg G-DSC: 90.15% | Avg L-DSC: 70.02%
+    > Threshold  75 Voxel | Avg G-DSC: 90.19% | Avg L-DSC: 71.38%
+    > Threshold 100 Voxel | Avg G-DSC: 90.19% | Avg L-DSC: 71.38%
+    > Threshold 125 Voxel | Avg G-DSC: 90.26% | Avg L-DSC: 72.57%
+    > Threshold 150 Voxel | Avg G-DSC: 90.10% | Avg L-DSC: 72.53%
+    > Threshold 175 Voxel | Avg G-DSC: 90.10% | Avg L-DSC: 72.53%
+    > Threshold 200 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 225 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 250 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 275 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 300 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 325 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 350 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 375 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 400 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 425 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 450 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 475 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+    > Threshold 500 Voxel | Avg G-DSC: 89.89% | Avg L-DSC: 72.48%
+
+  [Pasien: BraTS-GLI-00006-100]
+    > Threshold   0 Voxel | Avg G-DSC: 83.51% | Avg L-DSC: 68.20%
+    > Threshold  25 Voxel | Avg G-DSC: 83.49% | Avg L-DSC: 68.35%
+    > Threshold  50 Voxel | Avg G-DSC: 83.51% | Avg L-DSC: 68.54%
+    > Threshold  75 Voxel | Avg G-DSC: 83.56% | Avg L-DSC: 68.78%
+    > Threshold 100 Voxel | Avg G-DSC: 83.56% | Avg L-DSC: 68.78%
+    > Threshold 125 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 150 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 175 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 200 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 225 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 250 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 275 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 300 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 325 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 350 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 375 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 400 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 425 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 450 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 475 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+    > Threshold 500 Voxel | Avg G-DSC: 83.64% | Avg L-DSC: 69.09%
+
+🚀 Menguji Model: Attention U-Net (5 Slices) di cuda
+
+  [Pasien: BraTS-GLI-00005-100]
+    > Threshold   0 Voxel | Avg G-DSC: 24.49% | Avg L-DSC: 0.43%
+    > Threshold  25 Voxel | Avg G-DSC: 24.58% | Avg L-DSC: 0.72%
+    > Threshold  50 Voxel | Avg G-DSC: 24.67% | Avg L-DSC: 0.88%
+    > Threshold  75 Voxel | Avg G-DSC: 24.84% | Avg L-DSC: 1.08%
+    > Threshold 100 Voxel | Avg G-DSC: 24.99% | Avg L-DSC: 1.25%
+    > Threshold 125 Voxel | Avg G-DSC: 25.03% | Avg L-DSC: 1.32%
+    > Threshold 150 Voxel | Avg G-DSC: 25.09% | Avg L-DSC: 1.48%
+    > Threshold 175 Voxel | Avg G-DSC: 25.09% | Avg L-DSC: 1.48%
+    > Threshold 200 Voxel | Avg G-DSC: 25.26% | Avg L-DSC: 1.58%
+    > Threshold 225 Voxel | Avg G-DSC: 25.26% | Avg L-DSC: 1.58%
+    > Threshold 250 Voxel | Avg G-DSC: 25.58% | Avg L-DSC: 1.97%
+    > Threshold 275 Voxel | Avg G-DSC: 25.58% | Avg L-DSC: 1.97%
+    > Threshold 300 Voxel | Avg G-DSC: 25.58% | Avg L-DSC: 1.97%
+    > Threshold 325 Voxel | Avg G-DSC: 92.40% | Avg L-DSC: 68.81%
+    > Threshold 350 Voxel | Avg G-DSC: 92.40% | Avg L-DSC: 68.81%
+    > Threshold 375 Voxel | Avg G-DSC: 92.40% | Avg L-DSC: 68.81%
+    > Threshold 400 Voxel | Avg G-DSC: 92.40% | Avg L-DSC: 68.81%
+    > Threshold 425 Voxel | Avg G-DSC: 92.40% | Avg L-DSC: 68.81%
+    > Threshold 450 Voxel | Avg G-DSC: 92.40% | Avg L-DSC: 68.81%
+    > Threshold 475 Voxel | Avg G-DSC: 92.40% | Avg L-DSC: 68.81%
+    > Threshold 500 Voxel | Avg G-DSC: 92.40% | Avg L-DSC: 68.81%
+
+  [Pasien: BraTS-GLI-00005-101]
+    > Threshold   0 Voxel | Avg G-DSC: 26.54% | Avg L-DSC: 1.15%
+    > Threshold  25 Voxel | Avg G-DSC: 26.57% | Avg L-DSC: 1.90%
+    > Threshold  50 Voxel | Avg G-DSC: 26.60% | Avg L-DSC: 2.22%
+    > Threshold  75 Voxel | Avg G-DSC: 26.60% | Avg L-DSC: 2.22%
+    > Threshold 100 Voxel | Avg G-DSC: 26.67% | Avg L-DSC: 2.67%
+    > Threshold 125 Voxel | Avg G-DSC: 26.67% | Avg L-DSC: 2.67%
+    > Threshold 150 Voxel | Avg G-DSC: 26.74% | Avg L-DSC: 2.97%
+    > Threshold 175 Voxel | Avg G-DSC: 93.57% | Avg L-DSC: 70.51%
+    > Threshold 200 Voxel | Avg G-DSC: 93.57% | Avg L-DSC: 70.51%
+    > Threshold 225 Voxel | Avg G-DSC: 93.57% | Avg L-DSC: 70.51%
+    > Threshold 250 Voxel | Avg G-DSC: 93.80% | Avg L-DSC: 71.19%
+    > Threshold 275 Voxel | Avg G-DSC: 93.93% | Avg L-DSC: 72.12%
+    > Threshold 300 Voxel | Avg G-DSC: 93.93% | Avg L-DSC: 72.12%
+    > Threshold 325 Voxel | Avg G-DSC: 93.93% | Avg L-DSC: 72.12%
+    > Threshold 350 Voxel | Avg G-DSC: 93.93% | Avg L-DSC: 72.12%
+    > Threshold 375 Voxel | Avg G-DSC: 93.93% | Avg L-DSC: 72.12%
+    > Threshold 400 Voxel | Avg G-DSC: 93.93% | Avg L-DSC: 72.12%
+    > Threshold 425 Voxel | Avg G-DSC: 93.93% | Avg L-DSC: 72.12%
+    > Threshold 450 Voxel | Avg G-DSC: 93.93% | Avg L-DSC: 72.12%
+    > Threshold 475 Voxel | Avg G-DSC: 93.93% | Avg L-DSC: 72.12%
+    > Threshold 500 Voxel | Avg G-DSC: 93.93% | Avg L-DSC: 72.12%
+
+  [Pasien: BraTS-GLI-00006-100]
+    > Threshold   0 Voxel | Avg G-DSC: 23.39% | Avg L-DSC: 0.84%
+    > Threshold  25 Voxel | Avg G-DSC: 23.41% | Avg L-DSC: 1.38%
+    > Threshold  50 Voxel | Avg G-DSC: 23.47% | Avg L-DSC: 1.68%
+    > Threshold  75 Voxel | Avg G-DSC: 23.47% | Avg L-DSC: 1.68%
+    > Threshold 100 Voxel | Avg G-DSC: 23.44% | Avg L-DSC: 1.81%
+    > Threshold 125 Voxel | Avg G-DSC: 23.44% | Avg L-DSC: 1.81%
+    > Threshold 150 Voxel | Avg G-DSC: 90.33% | Avg L-DSC: 69.63%
+    > Threshold 175 Voxel | Avg G-DSC: 90.33% | Avg L-DSC: 69.63%
+    > Threshold 200 Voxel | Avg G-DSC: 90.33% | Avg L-DSC: 69.63%
+    > Threshold 225 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 250 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 275 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 300 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 325 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 350 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 375 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 400 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 425 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 450 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 475 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+    > Threshold 500 Voxel | Avg G-DSC: 90.31% | Avg L-DSC: 69.63%
+
+🚀 Menguji Model: Attention ResU-Net (5 Slices) di cuda
+
+  [Pasien: BraTS-GLI-00005-100]
+    > Threshold   0 Voxel | Avg G-DSC: 1.44% | Avg L-DSC: 0.09%
+    > Threshold  25 Voxel | Avg G-DSC: 1.43% | Avg L-DSC: 0.12%
+    > Threshold  50 Voxel | Avg G-DSC: 1.43% | Avg L-DSC: 0.12%
+    > Threshold  75 Voxel | Avg G-DSC: 68.10% | Avg L-DSC: 66.81%
+    > Threshold 100 Voxel | Avg G-DSC: 68.10% | Avg L-DSC: 66.81%
+    > Threshold 125 Voxel | Avg G-DSC: 67.81% | Avg L-DSC: 66.78%
+    > Threshold 150 Voxel | Avg G-DSC: 67.42% | Avg L-DSC: 66.74%
+    > Threshold 175 Voxel | Avg G-DSC: 67.42% | Avg L-DSC: 66.74%
+    > Threshold 200 Voxel | Avg G-DSC: 67.42% | Avg L-DSC: 66.74%
+    > Threshold 225 Voxel | Avg G-DSC: 67.42% | Avg L-DSC: 66.74%
+    > Threshold 250 Voxel | Avg G-DSC: 67.42% | Avg L-DSC: 66.74%
+    > Threshold 275 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 300 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 325 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 350 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 375 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 400 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 425 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 450 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 475 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 500 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+
+  [Pasien: BraTS-GLI-00005-101]
+    > Threshold   0 Voxel | Avg G-DSC: 76.10% | Avg L-DSC: 68.24%
+    > Threshold  25 Voxel | Avg G-DSC: 76.01% | Avg L-DSC: 68.54%
+    > Threshold  50 Voxel | Avg G-DSC: 76.01% | Avg L-DSC: 68.54%
+    > Threshold  75 Voxel | Avg G-DSC: 75.77% | Avg L-DSC: 68.49%
+    > Threshold 100 Voxel | Avg G-DSC: 75.59% | Avg L-DSC: 68.45%
+    > Threshold 125 Voxel | Avg G-DSC: 75.59% | Avg L-DSC: 68.45%
+    > Threshold 150 Voxel | Avg G-DSC: 75.59% | Avg L-DSC: 68.45%
+    > Threshold 175 Voxel | Avg G-DSC: 75.64% | Avg L-DSC: 68.91%
+    > Threshold 200 Voxel | Avg G-DSC: 75.64% | Avg L-DSC: 68.91%
+    > Threshold 225 Voxel | Avg G-DSC: 75.64% | Avg L-DSC: 68.91%
+    > Threshold 250 Voxel | Avg G-DSC: 75.64% | Avg L-DSC: 68.91%
+    > Threshold 275 Voxel | Avg G-DSC: 75.64% | Avg L-DSC: 68.91%
+    > Threshold 300 Voxel | Avg G-DSC: 75.64% | Avg L-DSC: 68.91%
+    > Threshold 325 Voxel | Avg G-DSC: 75.64% | Avg L-DSC: 68.91%
+    > Threshold 350 Voxel | Avg G-DSC: 75.64% | Avg L-DSC: 68.91%
+    > Threshold 375 Voxel | Avg G-DSC: 74.88% | Avg L-DSC: 68.72%
+    > Threshold 400 Voxel | Avg G-DSC: 74.88% | Avg L-DSC: 68.72%
+    > Threshold 425 Voxel | Avg G-DSC: 74.88% | Avg L-DSC: 68.72%
+    > Threshold 450 Voxel | Avg G-DSC: 74.88% | Avg L-DSC: 68.72%
+    > Threshold 475 Voxel | Avg G-DSC: 74.88% | Avg L-DSC: 68.72%
+    > Threshold 500 Voxel | Avg G-DSC: 74.88% | Avg L-DSC: 68.72%
+
+  [Pasien: BraTS-GLI-00006-100]
+    > Threshold   0 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold  25 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold  50 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold  75 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold 100 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold 125 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold 150 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold 175 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold 200 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold 225 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold 250 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold 275 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold 300 Voxel | Avg G-DSC: 0.00% | Avg L-DSC: 0.00%
+    > Threshold 325 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 350 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 375 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 400 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 425 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 450 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 475 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%
+    > Threshold 500 Voxel | Avg G-DSC: 66.67% | Avg L-DSC: 66.67%

@@ -1,0 +1,11 @@
+__pycache__
+brats25d_3slices_preprocessed
+brats25d_5slices_preprocessed
+dataset_split_3slices
+dataset_split_5slices
+inference_outputs
+test_dataset
+training_data_additional
+training_data1_v2
+brats2024-brats-gli-additionaltrainingdata.zip
+BRATS2024.zip

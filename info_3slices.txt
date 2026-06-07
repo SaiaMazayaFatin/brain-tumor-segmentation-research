@@ -1,0 +1,1654 @@
+============================================================
+MEMULAI EVALUASI 3 SLICES
+============================================================
+
+[INFO] Menggunakan Device: cuda | Arsitektur: 3 Slices
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00005-100
+Slice Visualisasi Z-Axis Terbaik: 124
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention ResU-Net
+  [Rata-Rata] G-DSC: 26.09% | L-DSC: 1.74%
+  - Region WT:
+    >> Global      | DSC: 78.28% | HD95: 74.90 mm
+    >> Lesion-wise | DSC: 5.22% | HD95: 316.96 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 2: ResU-Net
+  [Rata-Rata] G-DSC: 25.87% | L-DSC: 0.58%
+  - Region WT:
+    >> Global      | DSC: 77.61% | HD95: 83.64 mm
+    >> Lesion-wise | DSC: 1.73% | HD95: 331.72 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 3: U-Net
+  [Rata-Rata] G-DSC: 25.42% | L-DSC: 1.59%
+  - Region WT:
+    >> Global      | DSC: 76.25% | HD95: 70.04 mm
+    >> Lesion-wise | DSC: 4.77% | HD95: 249.42 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: Attention U-Net
+  [Rata-Rata] G-DSC: 24.77% | L-DSC: 0.83%
+  - Region WT:
+    >> Global      | DSC: 74.31% | HD95: 67.72 mm
+    >> Lesion-wise | DSC: 2.48% | HD95: 298.05 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00005-101
+Slice Visualisasi Z-Axis Terbaik: 125
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 92.60% | L-DSC: 69.03%
+  - Region WT:
+    >> Global      | DSC: 77.79% | HD95: 56.36 mm
+    >> Lesion-wise | DSC: 7.08% | HD95: 297.59 mm
+  - Region TC:
+    >> Global      | DSC: 100.00% | HD95: 0.00 mm
+    >> Lesion-wise | DSC: 100.00% | HD95: 0.00 mm
+  - Region ET:
+    >> Global      | DSC: 100.00% | HD95: 0.00 mm
+    >> Lesion-wise | DSC: 100.00% | HD95: 0.00 mm
+
+Rank 2: Attention ResU-Net
+  [Rata-Rata] G-DSC: 28.85% | L-DSC: 5.77%
+  - Region WT:
+    >> Global      | DSC: 86.54% | HD95: 44.49 mm
+    >> Lesion-wise | DSC: 17.32% | HD95: 311.56 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 27.93% | L-DSC: 1.47%
+  - Region WT:
+    >> Global      | DSC: 83.79% | HD95: 50.21 mm
+    >> Lesion-wise | DSC: 4.41% | HD95: 343.92 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: Attention U-Net
+  [Rata-Rata] G-DSC: 23.63% | L-DSC: 0.91%
+  - Region WT:
+    >> Global      | DSC: 70.88% | HD95: 66.23 mm
+    >> Lesion-wise | DSC: 2.73% | HD95: 361.77 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00006-100
+Slice Visualisasi Z-Axis Terbaik: 90
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 90.56% | L-DSC: 69.06%
+  - Region WT:
+    >> Global      | DSC: 71.69% | HD95: 65.92 mm
+    >> Lesion-wise | DSC: 7.17% | HD95: 342.29 mm
+  - Region TC:
+    >> Global      | DSC: 100.00% | HD95: 0.00 mm
+    >> Lesion-wise | DSC: 100.00% | HD95: 0.00 mm
+  - Region ET:
+    >> Global      | DSC: 100.00% | HD95: 0.00 mm
+    >> Lesion-wise | DSC: 100.00% | HD95: 0.00 mm
+
+Rank 2: Attention ResU-Net
+  [Rata-Rata] G-DSC: 85.70% | L-DSC: 69.05%
+  - Region WT:
+    >> Global      | DSC: 57.09% | HD95: 32.03 mm
+    >> Lesion-wise | DSC: 7.14% | HD95: 330.38 mm
+  - Region TC:
+    >> Global      | DSC: 100.00% | HD95: 0.00 mm
+    >> Lesion-wise | DSC: 100.00% | HD95: 0.00 mm
+  - Region ET:
+    >> Global      | DSC: 100.00% | HD95: 0.00 mm
+    >> Lesion-wise | DSC: 100.00% | HD95: 0.00 mm
+
+Rank 3: Attention U-Net
+  [Rata-Rata] G-DSC: 22.19% | L-DSC: 1.31%
+  - Region WT:
+    >> Global      | DSC: 66.56% | HD95: 107.28 mm
+    >> Lesion-wise | DSC: 3.92% | HD95: 342.91 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: ResU-Net
+  [Rata-Rata] G-DSC: 14.39% | L-DSC: 0.96%
+  - Region WT:
+    >> Global      | DSC: 43.17% | HD95: 67.56 mm
+    >> Lesion-wise | DSC: 2.88% | HD95: 352.64 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00006-101
+Slice Visualisasi Z-Axis Terbaik: 91
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 90.42% | L-DSC: 69.21%
+  - Region WT:
+    >> Global      | DSC: 71.26% | HD95: 96.36 mm
+    >> Lesion-wise | DSC: 7.63% | HD95: 345.34 mm
+  - Region TC:
+    >> Global      | DSC: 100.00% | HD95: 0.00 mm
+    >> Lesion-wise | DSC: 100.00% | HD95: 0.00 mm
+  - Region ET:
+    >> Global      | DSC: 100.00% | HD95: 0.00 mm
+    >> Lesion-wise | DSC: 100.00% | HD95: 0.00 mm
+
+Rank 2: Attention ResU-Net
+  [Rata-Rata] G-DSC: 23.83% | L-DSC: 1.42%
+  - Region WT:
+    >> Global      | DSC: 71.48% | HD95: 86.46 mm
+    >> Lesion-wise | DSC: 4.27% | HD95: 357.08 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 3: Attention U-Net
+  [Rata-Rata] G-DSC: 20.23% | L-DSC: 0.76%
+  - Region WT:
+    >> Global      | DSC: 60.69% | HD95: 97.87 mm
+    >> Lesion-wise | DSC: 2.29% | HD95: 363.17 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: ResU-Net
+  [Rata-Rata] G-DSC: 20.21% | L-DSC: 0.67%
+  - Region WT:
+    >> Global      | DSC: 60.62% | HD95: 112.38 mm
+    >> Lesion-wise | DSC: 2.01% | HD95: 365.10 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00008-100
+Slice Visualisasi Z-Axis Terbaik: 76
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 44.79% | L-DSC: 8.38%
+  - Region WT:
+    >> Global      | DSC: 53.67% | HD95: 88.62 mm
+    >> Lesion-wise | DSC: 4.47% | HD95: 349.30 mm
+  - Region TC:
+    >> Global      | DSC: 40.35% | HD95: 27.29 mm
+    >> Lesion-wise | DSC: 10.34% | HD95: 286.65 mm
+  - Region ET:
+    >> Global      | DSC: 40.35% | HD95: 27.29 mm
+    >> Lesion-wise | DSC: 10.34% | HD95: 286.65 mm
+
+Rank 2: ResU-Net
+  [Rata-Rata] G-DSC: 33.29% | L-DSC: 2.90%
+  - Region WT:
+    >> Global      | DSC: 58.98% | HD95: 68.65 mm
+    >> Lesion-wise | DSC: 4.91% | HD95: 347.64 mm
+  - Region TC:
+    >> Global      | DSC: 20.45% | HD95: 79.03 mm
+    >> Lesion-wise | DSC: 1.89% | HD95: 319.86 mm
+  - Region ET:
+    >> Global      | DSC: 20.45% | HD95: 79.03 mm
+    >> Lesion-wise | DSC: 1.89% | HD95: 319.86 mm
+
+Rank 3: Attention U-Net
+  [Rata-Rata] G-DSC: 29.87% | L-DSC: 3.52%
+  - Region WT:
+    >> Global      | DSC: 42.94% | HD95: 88.06 mm
+    >> Lesion-wise | DSC: 2.68% | HD95: 355.19 mm
+  - Region TC:
+    >> Global      | DSC: 23.34% | HD95: 79.30 mm
+    >> Lesion-wise | DSC: 3.94% | HD95: 324.05 mm
+  - Region ET:
+    >> Global      | DSC: 23.34% | HD95: 79.30 mm
+    >> Lesion-wise | DSC: 3.94% | HD95: 324.05 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 28.20% | L-DSC: 7.23%
+  - Region WT:
+    >> Global      | DSC: 17.75% | HD95: 68.65 mm
+    >> Lesion-wise | DSC: 4.44% | HD95: 296.91 mm
+  - Region TC:
+    >> Global      | DSC: 33.43% | HD95: 25.98 mm
+    >> Lesion-wise | DSC: 8.63% | HD95: 286.25 mm
+  - Region ET:
+    >> Global      | DSC: 33.43% | HD95: 25.98 mm
+    >> Lesion-wise | DSC: 8.63% | HD95: 286.25 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00008-101
+Slice Visualisasi Z-Axis Terbaik: 76
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 43.16% | L-DSC: 8.50%
+  - Region WT:
+    >> Global      | DSC: 57.96% | HD95: 78.19 mm
+    >> Lesion-wise | DSC: 7.24% | HD95: 336.15 mm
+  - Region TC:
+    >> Global      | DSC: 35.76% | HD95: 10.05 mm
+    >> Lesion-wise | DSC: 9.13% | HD95: 282.26 mm
+  - Region ET:
+    >> Global      | DSC: 35.76% | HD95: 10.05 mm
+    >> Lesion-wise | DSC: 9.13% | HD95: 282.26 mm
+
+Rank 2: ResU-Net
+  [Rata-Rata] G-DSC: 42.37% | L-DSC: 4.11%
+  - Region WT:
+    >> Global      | DSC: 71.49% | HD95: 76.54 mm
+    >> Lesion-wise | DSC: 7.15% | HD95: 343.35 mm
+  - Region TC:
+    >> Global      | DSC: 27.81% | HD95: 66.17 mm
+    >> Lesion-wise | DSC: 2.59% | HD95: 262.43 mm
+  - Region ET:
+    >> Global      | DSC: 27.81% | HD95: 66.17 mm
+    >> Lesion-wise | DSC: 2.59% | HD95: 262.43 mm
+
+Rank 3: Attention U-Net
+  [Rata-Rata] G-DSC: 33.13% | L-DSC: 4.76%
+  - Region WT:
+    >> Global      | DSC: 51.75% | HD95: 81.52 mm
+    >> Lesion-wise | DSC: 5.18% | HD95: 343.85 mm
+  - Region TC:
+    >> Global      | DSC: 16.91% | HD95: 80.57 mm
+    >> Lesion-wise | DSC: 2.85% | HD95: 324.26 mm
+  - Region ET:
+    >> Global      | DSC: 30.73% | HD95: 80.57 mm
+    >> Lesion-wise | DSC: 6.26% | HD95: 314.51 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 29.24% | L-DSC: 3.17%
+  - Region WT:
+    >> Global      | DSC: 62.85% | HD95: 74.07 mm
+    >> Lesion-wise | DSC: 6.98% | HD95: 339.79 mm
+  - Region TC:
+    >> Global      | DSC: 12.44% | HD95: 97.94 mm
+    >> Lesion-wise | DSC: 1.26% | HD95: 264.77 mm
+  - Region ET:
+    >> Global      | DSC: 12.44% | HD95: 97.94 mm
+    >> Lesion-wise | DSC: 1.26% | HD95: 264.77 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00008-102
+Slice Visualisasi Z-Axis Terbaik: 71
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention U-Net
+  [Rata-Rata] G-DSC: 78.81% | L-DSC: 57.02%
+  - Region WT:
+    >> Global      | DSC: 71.33% | HD95: 86.91 mm
+    >> Lesion-wise | DSC: 5.94% | HD95: 349.16 mm
+  - Region TC:
+    >> Global      | DSC: 82.55% | HD95: 2.00 mm
+    >> Lesion-wise | DSC: 82.55% | HD95: 2.00 mm
+  - Region ET:
+    >> Global      | DSC: 82.55% | HD95: 2.00 mm
+    >> Lesion-wise | DSC: 82.55% | HD95: 2.00 mm
+
+Rank 2: U-Net
+  [Rata-Rata] G-DSC: 76.02% | L-DSC: 54.51%
+  - Region WT:
+    >> Global      | DSC: 80.67% | HD95: 80.92 mm
+    >> Lesion-wise | DSC: 16.13% | HD95: 314.58 mm
+  - Region TC:
+    >> Global      | DSC: 73.70% | HD95: 3.00 mm
+    >> Lesion-wise | DSC: 73.70% | HD95: 3.00 mm
+  - Region ET:
+    >> Global      | DSC: 73.70% | HD95: 3.00 mm
+    >> Lesion-wise | DSC: 73.70% | HD95: 3.00 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 68.98% | L-DSC: 47.17%
+  - Region WT:
+    >> Global      | DSC: 76.07% | HD95: 8.31 mm
+    >> Lesion-wise | DSC: 76.07% | HD95: 8.31 mm
+  - Region TC:
+    >> Global      | DSC: 65.43% | HD95: 18.79 mm
+    >> Lesion-wise | DSC: 32.72% | HD95: 195.89 mm
+  - Region ET:
+    >> Global      | DSC: 65.43% | HD95: 18.79 mm
+    >> Lesion-wise | DSC: 32.72% | HD95: 195.89 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 35.56% | L-DSC: 35.56%
+  - Region WT:
+    >> Global      | DSC: 27.28% | HD95: 20.62 mm
+    >> Lesion-wise | DSC: 27.28% | HD95: 20.62 mm
+  - Region TC:
+    >> Global      | DSC: 39.70% | HD95: 4.69 mm
+    >> Lesion-wise | DSC: 39.70% | HD95: 4.69 mm
+  - Region ET:
+    >> Global      | DSC: 39.70% | HD95: 4.69 mm
+    >> Lesion-wise | DSC: 39.70% | HD95: 4.69 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00008-103
+Slice Visualisasi Z-Axis Terbaik: 74
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention U-Net
+  [Rata-Rata] G-DSC: 62.67% | L-DSC: 9.44%
+  - Region WT:
+    >> Global      | DSC: 66.28% | HD95: 90.34 mm
+    >> Lesion-wise | DSC: 5.52% | HD95: 349.45 mm
+  - Region TC:
+    >> Global      | DSC: 54.27% | HD95: 27.46 mm
+    >> Lesion-wise | DSC: 9.13% | HD95: 316.78 mm
+  - Region ET:
+    >> Global      | DSC: 67.45% | HD95: 20.83 mm
+    >> Lesion-wise | DSC: 13.65% | HD95: 298.85 mm
+
+Rank 2: Attention ResU-Net
+  [Rata-Rata] G-DSC: 46.93% | L-DSC: 11.27%
+  - Region WT:
+    >> Global      | DSC: 71.63% | HD95: 86.13 mm
+    >> Lesion-wise | DSC: 23.88% | HD95: 277.38 mm
+  - Region TC:
+    >> Global      | DSC: 34.58% | HD95: 39.23 mm
+    >> Lesion-wise | DSC: 4.97% | HD95: 325.89 mm
+  - Region ET:
+    >> Global      | DSC: 34.58% | HD95: 39.23 mm
+    >> Lesion-wise | DSC: 4.97% | HD95: 325.89 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 26.61% | L-DSC: 26.61%
+  - Region WT:
+    >> Global      | DSC: 79.82% | HD95: 7.87 mm
+    >> Lesion-wise | DSC: 79.82% | HD95: 7.87 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: U-Net
+  [Rata-Rata] G-DSC: 21.59% | L-DSC: 3.60%
+  - Region WT:
+    >> Global      | DSC: 64.78% | HD95: 65.92 mm
+    >> Lesion-wise | DSC: 10.80% | HD95: 321.82 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00009-100
+Slice Visualisasi Z-Axis Terbaik: 96
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention U-Net
+  [Rata-Rata] G-DSC: 67.72% | L-DSC: 3.15%
+  - Region WT:
+    >> Global      | DSC: 74.74% | HD95: 47.98 mm
+    >> Lesion-wise | DSC: 2.67% | HD95: 341.33 mm
+  - Region TC:
+    >> Global      | DSC: 64.96% | HD95: 68.80 mm
+    >> Lesion-wise | DSC: 3.44% | HD95: 341.54 mm
+  - Region ET:
+    >> Global      | DSC: 63.46% | HD95: 68.80 mm
+    >> Lesion-wise | DSC: 3.36% | HD95: 341.54 mm
+
+Rank 2: U-Net
+  [Rata-Rata] G-DSC: 51.21% | L-DSC: 2.43%
+  - Region WT:
+    >> Global      | DSC: 76.23% | HD95: 44.16 mm
+    >> Lesion-wise | DSC: 3.18% | HD95: 323.56 mm
+  - Region TC:
+    >> Global      | DSC: 38.87% | HD95: 77.65 mm
+    >> Lesion-wise | DSC: 2.07% | HD95: 328.04 mm
+  - Region ET:
+    >> Global      | DSC: 38.54% | HD95: 77.65 mm
+    >> Lesion-wise | DSC: 2.05% | HD95: 328.04 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 28.83% | L-DSC: 0.91%
+  - Region WT:
+    >> Global      | DSC: 17.42% | HD95: 51.44 mm
+    >> Lesion-wise | DSC: 0.48% | HD95: 364.07 mm
+  - Region TC:
+    >> Global      | DSC: 34.58% | HD95: 110.06 mm
+    >> Lesion-wise | DSC: 1.12% | HD95: 364.52 mm
+  - Region ET:
+    >> Global      | DSC: 34.50% | HD95: 110.06 mm
+    >> Lesion-wise | DSC: 1.12% | HD95: 364.52 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 19.16% | L-DSC: 0.93%
+  - Region WT:
+    >> Global      | DSC: 21.64% | HD95: 38.07 mm
+    >> Lesion-wise | DSC: 0.90% | HD95: 359.04 mm
+  - Region TC:
+    >> Global      | DSC: 17.90% | HD95: 84.68 mm
+    >> Lesion-wise | DSC: 0.95% | HD95: 358.42 mm
+  - Region ET:
+    >> Global      | DSC: 17.93% | HD95: 84.68 mm
+    >> Lesion-wise | DSC: 0.95% | HD95: 358.42 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00009-101
+Slice Visualisasi Z-Axis Terbaik: 107
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention U-Net
+  [Rata-Rata] G-DSC: 83.01% | L-DSC: 5.17%
+  - Region WT:
+    >> Global      | DSC: 82.03% | HD95: 82.72 mm
+    >> Lesion-wise | DSC: 3.57% | HD95: 360.38 mm
+  - Region TC:
+    >> Global      | DSC: 84.40% | HD95: 9.06 mm
+    >> Lesion-wise | DSC: 6.04% | HD95: 346.71 mm
+  - Region ET:
+    >> Global      | DSC: 82.59% | HD95: 9.06 mm
+    >> Lesion-wise | DSC: 5.91% | HD95: 346.71 mm
+
+Rank 2: U-Net
+  [Rata-Rata] G-DSC: 76.71% | L-DSC: 4.33%
+  - Region WT:
+    >> Global      | DSC: 82.28% | HD95: 44.77 mm
+    >> Lesion-wise | DSC: 3.75% | HD95: 358.08 mm
+  - Region TC:
+    >> Global      | DSC: 74.91% | HD95: 95.70 mm
+    >> Lesion-wise | DSC: 4.69% | HD95: 355.67 mm
+  - Region ET:
+    >> Global      | DSC: 72.94% | HD95: 95.70 mm
+    >> Lesion-wise | DSC: 4.57% | HD95: 355.67 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 47.65% | L-DSC: 1.14%
+  - Region WT:
+    >> Global      | DSC: 37.34% | HD95: 84.70 mm
+    >> Lesion-wise | DSC: 0.85% | HD95: 366.45 mm
+  - Region TC:
+    >> Global      | DSC: 52.35% | HD95: 109.52 mm
+    >> Lesion-wise | DSC: 1.28% | HD95: 366.57 mm
+  - Region ET:
+    >> Global      | DSC: 53.25% | HD95: 109.52 mm
+    >> Lesion-wise | DSC: 1.30% | HD95: 366.57 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 36.48% | L-DSC: 1.51%
+  - Region WT:
+    >> Global      | DSC: 42.53% | HD95: 49.78 mm
+    >> Lesion-wise | DSC: 1.85% | HD95: 358.95 mm
+  - Region TC:
+    >> Global      | DSC: 33.42% | HD95: 102.32 mm
+    >> Lesion-wise | DSC: 1.34% | HD95: 362.17 mm
+  - Region ET:
+    >> Global      | DSC: 33.50% | HD95: 102.32 mm
+    >> Lesion-wise | DSC: 1.34% | HD95: 362.17 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00020-100
+Slice Visualisasi Z-Axis Terbaik: 65
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 80.91% | L-DSC: 12.22%
+  - Region WT:
+    >> Global      | DSC: 83.44% | HD95: 40.63 mm
+    >> Lesion-wise | DSC: 13.91% | HD95: 317.61 mm
+  - Region TC:
+    >> Global      | DSC: 80.93% | HD95: 78.71 mm
+    >> Lesion-wise | DSC: 11.56% | HD95: 330.96 mm
+  - Region ET:
+    >> Global      | DSC: 78.37% | HD95: 78.71 mm
+    >> Lesion-wise | DSC: 11.20% | HD95: 330.96 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 79.57% | L-DSC: 13.12%
+  - Region WT:
+    >> Global      | DSC: 83.73% | HD95: 60.55 mm
+    >> Lesion-wise | DSC: 8.37% | HD95: 341.75 mm
+  - Region TC:
+    >> Global      | DSC: 79.00% | HD95: 79.33 mm
+    >> Lesion-wise | DSC: 15.80% | HD95: 314.27 mm
+  - Region ET:
+    >> Global      | DSC: 75.99% | HD95: 79.33 mm
+    >> Lesion-wise | DSC: 15.20% | HD95: 314.27 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 68.36% | L-DSC: 7.94%
+  - Region WT:
+    >> Global      | DSC: 77.36% | HD95: 41.51 mm
+    >> Lesion-wise | DSC: 11.05% | HD95: 325.64 mm
+  - Region TC:
+    >> Global      | DSC: 63.66% | HD95: 85.43 mm
+    >> Lesion-wise | DSC: 6.37% | HD95: 344.24 mm
+  - Region ET:
+    >> Global      | DSC: 64.07% | HD95: 85.43 mm
+    >> Lesion-wise | DSC: 6.41% | HD95: 344.24 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 63.74% | L-DSC: 9.09%
+  - Region WT:
+    >> Global      | DSC: 55.11% | HD95: 32.17 mm
+    >> Lesion-wise | DSC: 4.59% | HD95: 344.60 mm
+  - Region TC:
+    >> Global      | DSC: 67.26% | HD95: 78.03 mm
+    >> Lesion-wise | DSC: 11.21% | HD95: 323.84 mm
+  - Region ET:
+    >> Global      | DSC: 68.84% | HD95: 78.03 mm
+    >> Lesion-wise | DSC: 11.47% | HD95: 323.84 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00020-101
+Slice Visualisasi Z-Axis Terbaik: 65
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 84.13% | L-DSC: 32.75%
+  - Region WT:
+    >> Global      | DSC: 83.84% | HD95: 44.37 mm
+    >> Lesion-wise | DSC: 13.98% | HD95: 318.23 mm
+  - Region TC:
+    >> Global      | DSC: 84.61% | HD95: 75.01 mm
+    >> Lesion-wise | DSC: 42.30% | HD95: 224.01 mm
+  - Region ET:
+    >> Global      | DSC: 83.93% | HD95: 75.01 mm
+    >> Lesion-wise | DSC: 41.97% | HD95: 224.01 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 83.64% | L-DSC: 59.30%
+  - Region WT:
+    >> Global      | DSC: 83.47% | HD95: 51.96 mm
+    >> Lesion-wise | DSC: 10.43% | HD95: 332.87 mm
+  - Region TC:
+    >> Global      | DSC: 83.87% | HD95: 18.28 mm
+    >> Lesion-wise | DSC: 83.87% | HD95: 18.28 mm
+  - Region ET:
+    >> Global      | DSC: 83.59% | HD95: 18.28 mm
+    >> Lesion-wise | DSC: 83.59% | HD95: 18.28 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 78.53% | L-DSC: 22.52%
+  - Region WT:
+    >> Global      | DSC: 82.20% | HD95: 42.17 mm
+    >> Lesion-wise | DSC: 16.44% | HD95: 251.74 mm
+  - Region TC:
+    >> Global      | DSC: 77.00% | HD95: 76.46 mm
+    >> Lesion-wise | DSC: 25.67% | HD95: 274.15 mm
+  - Region ET:
+    >> Global      | DSC: 76.39% | HD95: 76.46 mm
+    >> Lesion-wise | DSC: 25.46% | HD95: 274.15 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 78.53% | L-DSC: 12.97%
+  - Region WT:
+    >> Global      | DSC: 75.16% | HD95: 51.44 mm
+    >> Lesion-wise | DSC: 6.84% | HD95: 318.72 mm
+  - Region TC:
+    >> Global      | DSC: 80.98% | HD95: 75.53 mm
+    >> Lesion-wise | DSC: 16.20% | HD95: 313.51 mm
+  - Region ET:
+    >> Global      | DSC: 79.43% | HD95: 75.53 mm
+    >> Lesion-wise | DSC: 15.89% | HD95: 313.51 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00027-100
+Slice Visualisasi Z-Axis Terbaik: 99
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention U-Net
+  [Rata-Rata] G-DSC: 73.85% | L-DSC: 11.99%
+  - Region WT:
+    >> Global      | DSC: 84.42% | HD95: 46.83 mm
+    >> Lesion-wise | DSC: 8.46% | HD95: 340.38 mm
+  - Region TC:
+    >> Global      | DSC: 68.57% | HD95: 63.98 mm
+    >> Lesion-wise | DSC: 13.75% | HD95: 311.20 mm
+  - Region ET:
+    >> Global      | DSC: 68.57% | HD95: 63.98 mm
+    >> Lesion-wise | DSC: 13.75% | HD95: 311.20 mm
+
+Rank 2: U-Net
+  [Rata-Rata] G-DSC: 69.88% | L-DSC: 16.10%
+  - Region WT:
+    >> Global      | DSC: 84.69% | HD95: 25.87 mm
+    >> Lesion-wise | DSC: 16.97% | HD95: 303.57 mm
+  - Region TC:
+    >> Global      | DSC: 62.47% | HD95: 13.45 mm
+    >> Lesion-wise | DSC: 15.66% | HD95: 283.11 mm
+  - Region ET:
+    >> Global      | DSC: 62.47% | HD95: 13.45 mm
+    >> Lesion-wise | DSC: 15.66% | HD95: 283.11 mm
+
+Rank 3: Attention ResU-Net
+  [Rata-Rata] G-DSC: 66.94% | L-DSC: 7.46%
+  - Region WT:
+    >> Global      | DSC: 74.70% | HD95: 46.66 mm
+    >> Lesion-wise | DSC: 8.32% | HD95: 336.74 mm
+  - Region TC:
+    >> Global      | DSC: 63.06% | HD95: 84.50 mm
+    >> Lesion-wise | DSC: 7.02% | HD95: 340.94 mm
+  - Region ET:
+    >> Global      | DSC: 63.06% | HD95: 84.50 mm
+    >> Lesion-wise | DSC: 7.02% | HD95: 340.94 mm
+
+Rank 4: ResU-Net
+  [Rata-Rata] G-DSC: 66.60% | L-DSC: 4.64%
+  - Region WT:
+    >> Global      | DSC: 80.87% | HD95: 44.83 mm
+    >> Lesion-wise | DSC: 5.40% | HD95: 351.12 mm
+  - Region TC:
+    >> Global      | DSC: 59.47% | HD95: 60.60 mm
+    >> Lesion-wise | DSC: 4.26% | HD95: 350.69 mm
+  - Region ET:
+    >> Global      | DSC: 59.47% | HD95: 60.60 mm
+    >> Lesion-wise | DSC: 4.26% | HD95: 350.69 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00027-101
+Slice Visualisasi Z-Axis Terbaik: 99
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: ResU-Net
+  [Rata-Rata] G-DSC: 78.07% | L-DSC: 22.26%
+  - Region WT:
+    >> Global      | DSC: 84.86% | HD95: 37.23 mm
+    >> Lesion-wise | DSC: 17.00% | HD95: 305.85 mm
+  - Region TC:
+    >> Global      | DSC: 74.98% | HD95: 44.03 mm
+    >> Lesion-wise | DSC: 25.00% | HD95: 263.34 mm
+  - Region ET:
+    >> Global      | DSC: 74.37% | HD95: 44.03 mm
+    >> Lesion-wise | DSC: 24.79% | HD95: 263.34 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 77.66% | L-DSC: 28.31%
+  - Region WT:
+    >> Global      | DSC: 84.24% | HD95: 54.68 mm
+    >> Lesion-wise | DSC: 10.54% | HD95: 333.21 mm
+  - Region TC:
+    >> Global      | DSC: 74.62% | HD95: 10.77 mm
+    >> Lesion-wise | DSC: 37.31% | HD95: 191.89 mm
+  - Region ET:
+    >> Global      | DSC: 74.13% | HD95: 10.77 mm
+    >> Lesion-wise | DSC: 37.07% | HD95: 191.89 mm
+
+Rank 3: U-Net
+  [Rata-Rata] G-DSC: 75.66% | L-DSC: 19.98%
+  - Region WT:
+    >> Global      | DSC: 82.60% | HD95: 46.80 mm
+    >> Lesion-wise | DSC: 11.81% | HD95: 326.40 mm
+  - Region TC:
+    >> Global      | DSC: 72.43% | HD95: 74.41 mm
+    >> Lesion-wise | DSC: 24.14% | HD95: 273.47 mm
+  - Region ET:
+    >> Global      | DSC: 71.95% | HD95: 74.41 mm
+    >> Lesion-wise | DSC: 23.99% | HD95: 273.47 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 74.67% | L-DSC: 16.30%
+  - Region WT:
+    >> Global      | DSC: 85.60% | HD95: 50.62 mm
+    >> Lesion-wise | DSC: 14.29% | HD95: 319.27 mm
+  - Region TC:
+    >> Global      | DSC: 69.36% | HD95: 85.96 mm
+    >> Lesion-wise | DSC: 17.34% | HD95: 301.24 mm
+  - Region ET:
+    >> Global      | DSC: 69.04% | HD95: 85.96 mm
+    >> Lesion-wise | DSC: 17.26% | HD95: 301.24 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00033-100
+Slice Visualisasi Z-Axis Terbaik: 70
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 23.87% | L-DSC: 3.98%
+  - Region WT:
+    >> Global      | DSC: 71.62% | HD95: 73.28 mm
+    >> Lesion-wise | DSC: 11.95% | HD95: 323.05 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 22.98% | L-DSC: 3.29%
+  - Region WT:
+    >> Global      | DSC: 68.93% | HD95: 78.84 mm
+    >> Lesion-wise | DSC: 9.86% | HD95: 330.98 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 21.48% | L-DSC: 3.07%
+  - Region WT:
+    >> Global      | DSC: 64.45% | HD95: 77.16 mm
+    >> Lesion-wise | DSC: 9.22% | HD95: 330.74 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 20.81% | L-DSC: 4.17%
+  - Region WT:
+    >> Global      | DSC: 62.44% | HD95: 72.74 mm
+    >> Lesion-wise | DSC: 12.51% | HD95: 312.95 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00033-101
+Slice Visualisasi Z-Axis Terbaik: 71
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 25.06% | L-DSC: 3.62%
+  - Region WT:
+    >> Global      | DSC: 75.18% | HD95: 75.11 mm
+    >> Lesion-wise | DSC: 10.85% | HD95: 248.75 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 2: ResU-Net
+  [Rata-Rata] G-DSC: 21.38% | L-DSC: 2.68%
+  - Region WT:
+    >> Global      | DSC: 64.14% | HD95: 75.17 mm
+    >> Lesion-wise | DSC: 8.05% | HD95: 335.77 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 3: Attention ResU-Net
+  [Rata-Rata] G-DSC: 20.86% | L-DSC: 1.92%
+  - Region WT:
+    >> Global      | DSC: 62.59% | HD95: 75.26 mm
+    >> Lesion-wise | DSC: 5.75% | HD95: 295.00 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: Attention U-Net
+  [Rata-Rata] G-DSC: 20.57% | L-DSC: 1.03%
+  - Region WT:
+    >> Global      | DSC: 61.70% | HD95: 82.01 mm
+    >> Lesion-wise | DSC: 3.10% | HD95: 345.36 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00046-100
+Slice Visualisasi Z-Axis Terbaik: 122
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 73.14% | L-DSC: 9.18%
+  - Region WT:
+    >> Global      | DSC: 75.80% | HD95: 71.91 mm
+    >> Lesion-wise | DSC: 5.42% | HD95: 331.05 mm
+  - Region TC:
+    >> Global      | DSC: 71.88% | HD95: 22.52 mm
+    >> Lesion-wise | DSC: 11.06% | HD95: 226.77 mm
+  - Region ET:
+    >> Global      | DSC: 71.75% | HD95: 22.52 mm
+    >> Lesion-wise | DSC: 11.06% | HD95: 226.77 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 69.97% | L-DSC: 6.47%
+  - Region WT:
+    >> Global      | DSC: 67.29% | HD95: 76.11 mm
+    >> Lesion-wise | DSC: 2.24% | HD95: 363.10 mm
+  - Region TC:
+    >> Global      | DSC: 71.64% | HD95: 21.68 mm
+    >> Lesion-wise | DSC: 8.62% | HD95: 296.64 mm
+  - Region ET:
+    >> Global      | DSC: 70.98% | HD95: 21.68 mm
+    >> Lesion-wise | DSC: 8.54% | HD95: 296.64 mm
+
+Rank 3: Attention ResU-Net
+  [Rata-Rata] G-DSC: 67.79% | L-DSC: 6.53%
+  - Region WT:
+    >> Global      | DSC: 74.04% | HD95: 73.88 mm
+    >> Lesion-wise | DSC: 5.70% | HD95: 327.97 mm
+  - Region TC:
+    >> Global      | DSC: 64.87% | HD95: 22.36 mm
+    >> Lesion-wise | DSC: 6.97% | HD95: 240.87 mm
+  - Region ET:
+    >> Global      | DSC: 64.46% | HD95: 22.36 mm
+    >> Lesion-wise | DSC: 6.93% | HD95: 240.87 mm
+
+Rank 4: ResU-Net
+  [Rata-Rata] G-DSC: 56.61% | L-DSC: 3.49%
+  - Region WT:
+    >> Global      | DSC: 67.53% | HD95: 74.33 mm
+    >> Lesion-wise | DSC: 3.07% | HD95: 346.73 mm
+  - Region TC:
+    >> Global      | DSC: 51.51% | HD95: 87.66 mm
+    >> Lesion-wise | DSC: 3.73% | HD95: 336.22 mm
+  - Region ET:
+    >> Global      | DSC: 50.79% | HD95: 87.66 mm
+    >> Lesion-wise | DSC: 3.68% | HD95: 336.22 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00046-101
+Slice Visualisasi Z-Axis Terbaik: 118
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention U-Net
+  [Rata-Rata] G-DSC: 82.45% | L-DSC: 12.06%
+  - Region WT:
+    >> Global      | DSC: 82.29% | HD95: 71.83 mm
+    >> Lesion-wise | DSC: 3.17% | HD95: 342.29 mm
+  - Region TC:
+    >> Global      | DSC: 80.43% | HD95: 69.36 mm
+    >> Lesion-wise | DSC: 16.09% | HD95: 312.27 mm
+  - Region ET:
+    >> Global      | DSC: 84.62% | HD95: 69.36 mm
+    >> Lesion-wise | DSC: 16.93% | HD95: 312.27 mm
+
+Rank 2: U-Net
+  [Rata-Rata] G-DSC: 81.80% | L-DSC: 15.17%
+  - Region WT:
+    >> Global      | DSC: 82.85% | HD95: 73.89 mm
+    >> Lesion-wise | DSC: 4.87% | HD95: 295.69 mm
+  - Region TC:
+    >> Global      | DSC: 79.83% | HD95: 25.10 mm
+    >> Lesion-wise | DSC: 19.96% | HD95: 204.97 mm
+  - Region ET:
+    >> Global      | DSC: 82.72% | HD95: 25.10 mm
+    >> Lesion-wise | DSC: 20.68% | HD95: 204.97 mm
+
+Rank 3: Attention ResU-Net
+  [Rata-Rata] G-DSC: 79.78% | L-DSC: 12.57%
+  - Region WT:
+    >> Global      | DSC: 82.60% | HD95: 72.69 mm
+    >> Lesion-wise | DSC: 6.35% | HD95: 330.76 mm
+  - Region TC:
+    >> Global      | DSC: 76.98% | HD95: 32.88 mm
+    >> Lesion-wise | DSC: 15.40% | HD95: 241.57 mm
+  - Region ET:
+    >> Global      | DSC: 79.77% | HD95: 32.88 mm
+    >> Lesion-wise | DSC: 15.96% | HD95: 241.57 mm
+
+Rank 4: ResU-Net
+  [Rata-Rata] G-DSC: 71.32% | L-DSC: 4.25%
+  - Region WT:
+    >> Global      | DSC: 80.97% | HD95: 64.62 mm
+    >> Lesion-wise | DSC: 3.24% | HD95: 340.71 mm
+  - Region TC:
+    >> Global      | DSC: 64.47% | HD95: 80.28 mm
+    >> Lesion-wise | DSC: 4.61% | HD95: 334.02 mm
+  - Region ET:
+    >> Global      | DSC: 68.52% | HD95: 80.28 mm
+    >> Lesion-wise | DSC: 4.90% | HD95: 334.02 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00060-100
+Slice Visualisasi Z-Axis Terbaik: 101
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 40.44% | L-DSC: 8.15%
+  - Region WT:
+    >> Global      | DSC: 73.22% | HD95: 66.86 mm
+    >> Lesion-wise | DSC: 5.67% | HD95: 284.53 mm
+  - Region TC:
+    >> Global      | DSC: 23.90% | HD95: 87.67 mm
+    >> Lesion-wise | DSC: 9.37% | HD95: 262.54 mm
+  - Region ET:
+    >> Global      | DSC: 24.21% | HD95: 87.67 mm
+    >> Lesion-wise | DSC: 9.41% | HD95: 262.54 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 39.27% | L-DSC: 13.54%
+  - Region WT:
+    >> Global      | DSC: 75.43% | HD95: 74.66 mm
+    >> Lesion-wise | DSC: 3.94% | HD95: 313.65 mm
+  - Region TC:
+    >> Global      | DSC: 21.04% | HD95: 17.83 mm
+    >> Lesion-wise | DSC: 18.31% | HD95: 152.10 mm
+  - Region ET:
+    >> Global      | DSC: 21.33% | HD95: 17.83 mm
+    >> Lesion-wise | DSC: 18.36% | HD95: 152.10 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 33.28% | L-DSC: 3.02%
+  - Region WT:
+    >> Global      | DSC: 77.04% | HD95: 45.93 mm
+    >> Lesion-wise | DSC: 5.01% | HD95: 302.41 mm
+  - Region TC:
+    >> Global      | DSC: 11.33% | HD95: 90.74 mm
+    >> Lesion-wise | DSC: 2.03% | HD95: 327.26 mm
+  - Region ET:
+    >> Global      | DSC: 11.46% | HD95: 90.74 mm
+    >> Lesion-wise | DSC: 2.03% | HD95: 327.26 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 24.98% | L-DSC: 5.68%
+  - Region WT:
+    >> Global      | DSC: 58.43% | HD95: 36.07 mm
+    >> Lesion-wise | DSC: 5.72% | HD95: 275.77 mm
+  - Region TC:
+    >> Global      | DSC: 8.19% | HD95: 48.28 mm
+    >> Lesion-wise | DSC: 5.67% | HD95: 326.57 mm
+  - Region ET:
+    >> Global      | DSC: 8.32% | HD95: 48.28 mm
+    >> Lesion-wise | DSC: 5.67% | HD95: 326.57 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00060-101
+Slice Visualisasi Z-Axis Terbaik: 102
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention U-Net
+  [Rata-Rata] G-DSC: 36.32% | L-DSC: 4.59%
+  - Region WT:
+    >> Global      | DSC: 78.27% | HD95: 77.31 mm
+    >> Lesion-wise | DSC: 4.74% | HD95: 327.59 mm
+  - Region TC:
+    >> Global      | DSC: 15.34% | HD95: 20.15 mm
+    >> Lesion-wise | DSC: 4.52% | HD95: 187.44 mm
+  - Region ET:
+    >> Global      | DSC: 15.34% | HD95: 20.15 mm
+    >> Lesion-wise | DSC: 4.52% | HD95: 187.44 mm
+
+Rank 2: U-Net
+  [Rata-Rata] G-DSC: 35.42% | L-DSC: 4.30%
+  - Region WT:
+    >> Global      | DSC: 77.73% | HD95: 55.17 mm
+    >> Lesion-wise | DSC: 6.94% | HD95: 302.73 mm
+  - Region TC:
+    >> Global      | DSC: 14.26% | HD95: 86.03 mm
+    >> Lesion-wise | DSC: 2.98% | HD95: 235.48 mm
+  - Region ET:
+    >> Global      | DSC: 14.26% | HD95: 86.03 mm
+    >> Lesion-wise | DSC: 2.98% | HD95: 235.48 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 35.41% | L-DSC: 2.08%
+  - Region WT:
+    >> Global      | DSC: 77.06% | HD95: 55.44 mm
+    >> Lesion-wise | DSC: 4.37% | HD95: 340.18 mm
+  - Region TC:
+    >> Global      | DSC: 14.58% | HD95: 86.88 mm
+    >> Lesion-wise | DSC: 0.93% | HD95: 292.31 mm
+  - Region ET:
+    >> Global      | DSC: 14.58% | HD95: 86.88 mm
+    >> Lesion-wise | DSC: 0.93% | HD95: 292.31 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 33.03% | L-DSC: 5.18%
+  - Region WT:
+    >> Global      | DSC: 71.76% | HD95: 62.62 mm
+    >> Lesion-wise | DSC: 7.30% | HD95: 278.86 mm
+  - Region TC:
+    >> Global      | DSC: 13.66% | HD95: 96.77 mm
+    >> Lesion-wise | DSC: 4.11% | HD95: 255.42 mm
+  - Region ET:
+    >> Global      | DSC: 13.66% | HD95: 96.77 mm
+    >> Lesion-wise | DSC: 4.11% | HD95: 255.42 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00063-100
+Slice Visualisasi Z-Axis Terbaik: 134
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention ResU-Net
+  [Rata-Rata] G-DSC: 65.87% | L-DSC: 45.26%
+  - Region WT:
+    >> Global      | DSC: 72.24% | HD95: 18.14 mm
+    >> Lesion-wise | DSC: 72.24% | HD95: 18.14 mm
+  - Region TC:
+    >> Global      | DSC: 61.22% | HD95: 9.43 mm
+    >> Lesion-wise | DSC: 31.02% | HD95: 188.30 mm
+  - Region ET:
+    >> Global      | DSC: 64.14% | HD95: 9.43 mm
+    >> Lesion-wise | DSC: 32.53% | HD95: 188.30 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 50.24% | L-DSC: 15.38%
+  - Region WT:
+    >> Global      | DSC: 68.62% | HD95: 94.32 mm
+    >> Lesion-wise | DSC: 4.29% | HD95: 355.58 mm
+  - Region TC:
+    >> Global      | DSC: 39.44% | HD95: 9.64 mm
+    >> Lesion-wise | DSC: 20.10% | HD95: 190.44 mm
+  - Region ET:
+    >> Global      | DSC: 42.64% | HD95: 9.64 mm
+    >> Lesion-wise | DSC: 21.76% | HD95: 190.44 mm
+
+Rank 3: U-Net
+  [Rata-Rata] G-DSC: 49.37% | L-DSC: 13.20%
+  - Region WT:
+    >> Global      | DSC: 77.29% | HD95: 95.07 mm
+    >> Lesion-wise | DSC: 15.46% | HD95: 317.41 mm
+  - Region TC:
+    >> Global      | DSC: 41.11% | HD95: 11.00 mm
+    >> Lesion-wise | DSC: 14.00% | HD95: 252.10 mm
+  - Region ET:
+    >> Global      | DSC: 29.71% | HD95: 11.00 mm
+    >> Lesion-wise | DSC: 10.16% | HD95: 252.10 mm
+
+Rank 4: ResU-Net
+  [Rata-Rata] G-DSC: 45.21% | L-DSC: 30.01%
+  - Region WT:
+    >> Global      | DSC: 74.45% | HD95: 10.63 mm
+    >> Lesion-wise | DSC: 74.45% | HD95: 10.63 mm
+  - Region TC:
+    >> Global      | DSC: 29.71% | HD95: 9.27 mm
+    >> Lesion-wise | DSC: 7.57% | HD95: 280.97 mm
+  - Region ET:
+    >> Global      | DSC: 31.46% | HD95: 9.27 mm
+    >> Lesion-wise | DSC: 8.02% | HD95: 280.97 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00063-101
+Slice Visualisasi Z-Axis Terbaik: 124
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention ResU-Net
+  [Rata-Rata] G-DSC: 87.21% | L-DSC: 13.95%
+  - Region WT:
+    >> Global      | DSC: 89.89% | HD95: 58.77 mm
+    >> Lesion-wise | DSC: 12.89% | HD95: 328.11 mm
+  - Region TC:
+    >> Global      | DSC: 86.52% | HD95: 69.52 mm
+    >> Lesion-wise | DSC: 14.58% | HD95: 318.22 mm
+  - Region ET:
+    >> Global      | DSC: 85.23% | HD95: 69.52 mm
+    >> Lesion-wise | DSC: 14.37% | HD95: 318.22 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 86.38% | L-DSC: 11.35%
+  - Region WT:
+    >> Global      | DSC: 83.53% | HD95: 91.86 mm
+    >> Lesion-wise | DSC: 4.00% | HD95: 347.90 mm
+  - Region TC:
+    >> Global      | DSC: 88.01% | HD95: 60.22 mm
+    >> Lesion-wise | DSC: 15.06% | HD95: 230.67 mm
+  - Region ET:
+    >> Global      | DSC: 87.59% | HD95: 60.22 mm
+    >> Lesion-wise | DSC: 14.99% | HD95: 230.67 mm
+
+Rank 3: U-Net
+  [Rata-Rata] G-DSC: 86.13% | L-DSC: 29.02%
+  - Region WT:
+    >> Global      | DSC: 87.80% | HD95: 53.94 mm
+    >> Lesion-wise | DSC: 29.37% | HD95: 251.50 mm
+  - Region TC:
+    >> Global      | DSC: 85.77% | HD95: 68.62 mm
+    >> Lesion-wise | DSC: 28.99% | HD95: 140.31 mm
+  - Region ET:
+    >> Global      | DSC: 84.83% | HD95: 68.62 mm
+    >> Lesion-wise | DSC: 28.69% | HD95: 140.31 mm
+
+Rank 4: ResU-Net
+  [Rata-Rata] G-DSC: 82.58% | L-DSC: 4.50%
+  - Region WT:
+    >> Global      | DSC: 91.14% | HD95: 75.39 mm
+    >> Lesion-wise | DSC: 5.10% | HD95: 342.74 mm
+  - Region TC:
+    >> Global      | DSC: 78.97% | HD95: 97.09 mm
+    >> Lesion-wise | DSC: 4.24% | HD95: 345.57 mm
+  - Region ET:
+    >> Global      | DSC: 77.63% | HD95: 97.09 mm
+    >> Lesion-wise | DSC: 4.17% | HD95: 345.57 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00078-100
+Slice Visualisasi Z-Axis Terbaik: 111
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: ResU-Net
+  [Rata-Rata] G-DSC: 26.96% | L-DSC: 1.32%
+  - Region WT:
+    >> Global      | DSC: 80.89% | HD95: 44.38 mm
+    >> Lesion-wise | DSC: 3.95% | HD95: 327.87 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 25.24% | L-DSC: 0.97%
+  - Region WT:
+    >> Global      | DSC: 75.71% | HD95: 57.76 mm
+    >> Lesion-wise | DSC: 2.91% | HD95: 354.37 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 3: U-Net
+  [Rata-Rata] G-DSC: 23.48% | L-DSC: 1.40%
+  - Region WT:
+    >> Global      | DSC: 70.44% | HD95: 58.97 mm
+    >> Lesion-wise | DSC: 4.21% | HD95: 342.59 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 20.35% | L-DSC: 1.20%
+  - Region WT:
+    >> Global      | DSC: 61.06% | HD95: 54.83 mm
+    >> Lesion-wise | DSC: 3.60% | HD95: 343.07 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00078-101
+Slice Visualisasi Z-Axis Terbaik: 110
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: ResU-Net
+  [Rata-Rata] G-DSC: 27.01% | L-DSC: 1.95%
+  - Region WT:
+    >> Global      | DSC: 81.03% | HD95: 25.65 mm
+    >> Lesion-wise | DSC: 5.86% | HD95: 305.40 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 25.22% | L-DSC: 1.77%
+  - Region WT:
+    >> Global      | DSC: 75.65% | HD95: 43.13 mm
+    >> Lesion-wise | DSC: 5.31% | HD95: 338.09 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 3: Attention ResU-Net
+  [Rata-Rata] G-DSC: 24.16% | L-DSC: 2.59%
+  - Region WT:
+    >> Global      | DSC: 72.49% | HD95: 22.85 mm
+    >> Lesion-wise | DSC: 7.77% | HD95: 267.87 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: U-Net
+  [Rata-Rata] G-DSC: 23.78% | L-DSC: 3.02%
+  - Region WT:
+    >> Global      | DSC: 71.34% | HD95: 50.61 mm
+    >> Lesion-wise | DSC: 9.06% | HD95: 245.39 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00080-100
+Slice Visualisasi Z-Axis Terbaik: 116
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: U-Net
+  [Rata-Rata] G-DSC: 85.80% | L-DSC: 33.57%
+  - Region WT:
+    >> Global      | DSC: 83.99% | HD95: 85.01 mm
+    >> Lesion-wise | DSC: 14.00% | HD95: 325.00 mm
+  - Region TC:
+    >> Global      | DSC: 86.96% | HD95: 7.00 mm
+    >> Lesion-wise | DSC: 43.48% | HD95: 190.00 mm
+  - Region ET:
+    >> Global      | DSC: 86.46% | HD95: 4.58 mm
+    >> Lesion-wise | DSC: 43.23% | HD95: 188.79 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 84.60% | L-DSC: 21.25%
+  - Region WT:
+    >> Global      | DSC: 81.28% | HD95: 73.51 mm
+    >> Lesion-wise | DSC: 6.25% | HD95: 349.96 mm
+  - Region TC:
+    >> Global      | DSC: 86.93% | HD95: 49.20 mm
+    >> Lesion-wise | DSC: 28.98% | HD95: 265.07 mm
+  - Region ET:
+    >> Global      | DSC: 85.60% | HD95: 49.20 mm
+    >> Lesion-wise | DSC: 28.53% | HD95: 265.07 mm
+
+Rank 3: Attention ResU-Net
+  [Rata-Rata] G-DSC: 74.25% | L-DSC: 61.09%
+  - Region WT:
+    >> Global      | DSC: 78.96% | HD95: 18.17 mm
+    >> Lesion-wise | DSC: 39.48% | HD95: 195.58 mm
+  - Region TC:
+    >> Global      | DSC: 66.33% | HD95: 8.66 mm
+    >> Lesion-wise | DSC: 66.33% | HD95: 8.66 mm
+  - Region ET:
+    >> Global      | DSC: 77.45% | HD95: 8.66 mm
+    >> Lesion-wise | DSC: 77.45% | HD95: 8.66 mm
+
+Rank 4: ResU-Net
+  [Rata-Rata] G-DSC: 68.00% | L-DSC: 5.70%
+  - Region WT:
+    >> Global      | DSC: 74.37% | HD95: 72.23 mm
+    >> Lesion-wise | DSC: 5.31% | HD95: 351.52 mm
+  - Region TC:
+    >> Global      | DSC: 60.41% | HD95: 80.83 mm
+    >> Lesion-wise | DSC: 5.49% | HD95: 346.44 mm
+  - Region ET:
+    >> Global      | DSC: 69.24% | HD95: 80.83 mm
+    >> Lesion-wise | DSC: 6.29% | HD95: 346.44 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00080-101
+Slice Visualisasi Z-Axis Terbaik: 116
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention U-Net
+  [Rata-Rata] G-DSC: 88.92% | L-DSC: 13.38%
+  - Region WT:
+    >> Global      | DSC: 86.80% | HD95: 68.28 mm
+    >> Lesion-wise | DSC: 4.13% | HD95: 358.49 mm
+  - Region TC:
+    >> Global      | DSC: 91.90% | HD95: 9.17 mm
+    >> Lesion-wise | DSC: 18.38% | HD95: 300.23 mm
+  - Region ET:
+    >> Global      | DSC: 88.05% | HD95: 9.17 mm
+    >> Lesion-wise | DSC: 17.61% | HD95: 300.23 mm
+
+Rank 2: U-Net
+  [Rata-Rata] G-DSC: 87.81% | L-DSC: 19.58%
+  - Region WT:
+    >> Global      | DSC: 85.42% | HD95: 71.67 mm
+    >> Lesion-wise | DSC: 14.24% | HD95: 322.78 mm
+  - Region TC:
+    >> Global      | DSC: 90.84% | HD95: 5.74 mm
+    >> Lesion-wise | DSC: 22.71% | HD95: 281.21 mm
+  - Region ET:
+    >> Global      | DSC: 87.17% | HD95: 5.74 mm
+    >> Lesion-wise | DSC: 21.79% | HD95: 281.21 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 87.09% | L-DSC: 4.94%
+  - Region WT:
+    >> Global      | DSC: 92.35% | HD95: 63.61 mm
+    >> Lesion-wise | DSC: 5.43% | HD95: 354.80 mm
+  - Region TC:
+    >> Global      | DSC: 85.13% | HD95: 75.17 mm
+    >> Lesion-wise | DSC: 4.73% | HD95: 356.45 mm
+  - Region ET:
+    >> Global      | DSC: 83.78% | HD95: 75.17 mm
+    >> Lesion-wise | DSC: 4.65% | HD95: 356.45 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 85.60% | L-DSC: 12.34%
+  - Region WT:
+    >> Global      | DSC: 91.51% | HD95: 46.91 mm
+    >> Lesion-wise | DSC: 11.44% | HD95: 332.24 mm
+  - Region TC:
+    >> Global      | DSC: 83.06% | HD95: 16.06 mm
+    >> Lesion-wise | DSC: 13.85% | HD95: 313.51 mm
+  - Region ET:
+    >> Global      | DSC: 82.22% | HD95: 16.06 mm
+    >> Lesion-wise | DSC: 11.75% | HD95: 322.01 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00085-100
+Slice Visualisasi Z-Axis Terbaik: 116
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention ResU-Net
+  [Rata-Rata] G-DSC: 22.81% | L-DSC: 2.07%
+  - Region WT:
+    >> Global      | DSC: 68.42% | HD95: 51.66 mm
+    >> Lesion-wise | DSC: 6.21% | HD95: 346.22 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 2: U-Net
+  [Rata-Rata] G-DSC: 21.02% | L-DSC: 1.49%
+  - Region WT:
+    >> Global      | DSC: 63.05% | HD95: 93.53 mm
+    >> Lesion-wise | DSC: 4.48% | HD95: 338.95 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 21.00% | L-DSC: 0.41%
+  - Region WT:
+    >> Global      | DSC: 63.01% | HD95: 79.56 mm
+    >> Lesion-wise | DSC: 1.23% | HD95: 367.83 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: Attention U-Net
+  [Rata-Rata] G-DSC: 18.88% | L-DSC: 0.74%
+  - Region WT:
+    >> Global      | DSC: 56.64% | HD95: 71.90 mm
+    >> Lesion-wise | DSC: 2.23% | HD95: 322.70 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00085-101
+Slice Visualisasi Z-Axis Terbaik: 117
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention ResU-Net
+  [Rata-Rata] G-DSC: 25.25% | L-DSC: 1.97%
+  - Region WT:
+    >> Global      | DSC: 75.76% | HD95: 66.68 mm
+    >> Lesion-wise | DSC: 5.92% | HD95: 329.43 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 2: U-Net
+  [Rata-Rata] G-DSC: 25.13% | L-DSC: 4.22%
+  - Region WT:
+    >> Global      | DSC: 75.40% | HD95: 46.57 mm
+    >> Lesion-wise | DSC: 12.66% | HD95: 318.60 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 20.88% | L-DSC: 1.17%
+  - Region WT:
+    >> Global      | DSC: 62.64% | HD95: 68.95 mm
+    >> Lesion-wise | DSC: 3.51% | HD95: 356.11 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+Rank 4: Attention U-Net
+  [Rata-Rata] G-DSC: 19.65% | L-DSC: 0.76%
+  - Region WT:
+    >> Global      | DSC: 58.95% | HD95: 68.92 mm
+    >> Lesion-wise | DSC: 2.28% | HD95: 361.30 mm
+  - Region TC:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+  - Region ET:
+    >> Global      | DSC: 0.00% | HD95: 373.00 mm
+    >> Lesion-wise | DSC: 0.00% | HD95: 373.00 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00096-100
+Slice Visualisasi Z-Axis Terbaik: 81
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: Attention U-Net
+  [Rata-Rata] G-DSC: 83.08% | L-DSC: 9.31%
+  - Region WT:
+    >> Global      | DSC: 85.48% | HD95: 68.66 mm
+    >> Lesion-wise | DSC: 4.50% | HD95: 356.98 mm
+  - Region TC:
+    >> Global      | DSC: 81.51% | HD95: 58.01 mm
+    >> Lesion-wise | DSC: 11.66% | HD95: 328.00 mm
+  - Region ET:
+    >> Global      | DSC: 82.26% | HD95: 58.01 mm
+    >> Lesion-wise | DSC: 11.77% | HD95: 328.00 mm
+
+Rank 2: U-Net
+  [Rata-Rata] G-DSC: 79.63% | L-DSC: 7.51%
+  - Region WT:
+    >> Global      | DSC: 88.18% | HD95: 63.40 mm
+    >> Lesion-wise | DSC: 8.82% | HD95: 342.04 mm
+  - Region TC:
+    >> Global      | DSC: 75.14% | HD95: 58.91 mm
+    >> Lesion-wise | DSC: 6.84% | HD95: 344.45 mm
+  - Region ET:
+    >> Global      | DSC: 75.56% | HD95: 58.91 mm
+    >> Lesion-wise | DSC: 6.88% | HD95: 344.45 mm
+
+Rank 3: ResU-Net
+  [Rata-Rata] G-DSC: 78.21% | L-DSC: 4.44%
+  - Region WT:
+    >> Global      | DSC: 79.10% | HD95: 51.97 mm
+    >> Lesion-wise | DSC: 4.65% | HD95: 354.12 mm
+  - Region TC:
+    >> Global      | DSC: 77.43% | HD95: 68.51 mm
+    >> Lesion-wise | DSC: 4.31% | HD95: 311.98 mm
+  - Region ET:
+    >> Global      | DSC: 78.10% | HD95: 68.51 mm
+    >> Lesion-wise | DSC: 4.35% | HD95: 311.98 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 62.11% | L-DSC: 9.80%
+  - Region WT:
+    >> Global      | DSC: 47.95% | HD95: 37.58 mm
+    >> Lesion-wise | DSC: 9.59% | HD95: 305.92 mm
+  - Region TC:
+    >> Global      | DSC: 68.84% | HD95: 59.44 mm
+    >> Lesion-wise | DSC: 9.85% | HD95: 328.21 mm
+  - Region ET:
+    >> Global      | DSC: 69.53% | HD95: 59.44 mm
+    >> Lesion-wise | DSC: 9.95% | HD95: 328.21 mm
+
+
+============================================================
+EVALUASI PASIEN: BraTS-GLI-00096-101
+Slice Visualisasi Z-Axis Terbaik: 74
+============================================================
+Peringkat Berdasarkan: Rata-Rata G-DSC & L-DSC
+
+Rank 1: ResU-Net
+  [Rata-Rata] G-DSC: 85.55% | L-DSC: 5.71%
+  - Region WT:
+    >> Global      | DSC: 89.55% | HD95: 68.62 mm
+    >> Lesion-wise | DSC: 5.60% | HD95: 353.98 mm
+  - Region TC:
+    >> Global      | DSC: 83.45% | HD95: 86.64 mm
+    >> Lesion-wise | DSC: 5.96% | HD95: 352.55 mm
+  - Region ET:
+    >> Global      | DSC: 83.64% | HD95: 86.64 mm
+    >> Lesion-wise | DSC: 5.58% | HD95: 353.91 mm
+
+Rank 2: Attention U-Net
+  [Rata-Rata] G-DSC: 85.26% | L-DSC: 14.85%
+  - Region WT:
+    >> Global      | DSC: 84.81% | HD95: 76.85 mm
+    >> Lesion-wise | DSC: 6.06% | HD95: 331.83 mm
+  - Region TC:
+    >> Global      | DSC: 85.34% | HD95: 9.49 mm
+    >> Lesion-wise | DSC: 21.35% | HD95: 198.32 mm
+  - Region ET:
+    >> Global      | DSC: 85.64% | HD95: 9.49 mm
+    >> Lesion-wise | DSC: 17.14% | HD95: 233.25 mm
+
+Rank 3: U-Net
+  [Rata-Rata] G-DSC: 84.03% | L-DSC: 16.70%
+  - Region WT:
+    >> Global      | DSC: 80.93% | HD95: 69.40 mm
+    >> Lesion-wise | DSC: 11.56% | HD95: 329.63 mm
+  - Region TC:
+    >> Global      | DSC: 85.53% | HD95: 5.10 mm
+    >> Lesion-wise | DSC: 21.39% | HD95: 281.02 mm
+  - Region ET:
+    >> Global      | DSC: 85.63% | HD95: 5.00 mm
+    >> Lesion-wise | DSC: 17.14% | HD95: 299.32 mm
+
+Rank 4: Attention ResU-Net
+  [Rata-Rata] G-DSC: 81.92% | L-DSC: 13.89%
+  - Region WT:
+    >> Global      | DSC: 84.26% | HD95: 67.24 mm
+    >> Lesion-wise | DSC: 12.04% | HD95: 287.85 mm
+  - Region TC:
+    >> Global      | DSC: 80.92% | HD95: 85.33 mm
+    >> Lesion-wise | DSC: 16.20% | HD95: 258.55 mm
+  - Region ET:
+    >> Global      | DSC: 80.57% | HD95: 85.33 mm
+    >> Lesion-wise | DSC: 13.44% | HD95: 277.62 mm
